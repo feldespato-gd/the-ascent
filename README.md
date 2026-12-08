@@ -34,7 +34,11 @@
 - **Master each road** and earn its own badges, tier by tier
 - **Collect medals**, from Common to Legendary
 
-Every road was built level by level, played through and reworked until it felt right. Thanks for stopping by, and enjoy the climb.
+## Why I made this
+
+I like GD, and I like playing with a roadmap: clear objectives, small goals along the way, tiers and ranks to climb. GD doesn't give you that kind of direction, and that's part of its charm, but I missed the roadmap feeling. So I built paths to the demons I want to beat, each with its own completionist side for anyone who wants every goal. Every road was built level by level, played through and reworked until it felt right.
+
+I thought others might enjoy playing this way too. Thanks for stopping by, and enjoy the climb.
 
 ## A look inside
 
@@ -43,7 +47,11 @@ Every road was built level by level, played through and reworked until it felt r
 </p>
 <p align="center">
   <img src="docs/images/inferno-map.webp" alt="The Inferno map, nine circles down to Nine Circles" width="49%">
+  <img src="docs/images/red-tide-map.webp" alt="The Red Tide map, through blood up to Bloodbath" width="49%">
+</p>
+<p align="center">
   <img src="docs/images/chapter-screen.webp" alt="A chapter of Sanctum with its levels, progress and stars" width="49%">
+  <img src="docs/images/profile.webp" alt="The profile: rank, medals and the ladder of titles" width="49%">
 </p>
 
 ## The roads
