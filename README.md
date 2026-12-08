@@ -50,7 +50,7 @@ I thought others might enjoy playing this way too. Thanks for stopping by, and e
   <img src="docs/images/red-tide-map.webp" alt="The Red Tide map, through blood up to Bloodbath" width="49%">
 </p>
 <p align="center">
-  <img src="docs/images/chapter-screen.webp" alt="A chapter of Sanctum with its levels, progress and stars" width="49%">
+  <img src="docs/images/mastery.png" alt="Sanctum mastery: seven tiers to reach, and where the points come from" width="49%">
   <img src="docs/images/profile.webp" alt="The profile: rank, medals and the ladder of titles" width="49%">
 </p>
 
