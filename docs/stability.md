@@ -5,11 +5,12 @@ reviewers and for future changes. Written after a full review of the code (Decem
 with the fixes it led to.
 
 ## How it was made
-The mod was developed with AI assistance (Claude) for speed, closely supervised by the
-developer: every feature was planned, played and checked in game step by step, visual changes
-went through several rounds of feedback, and the code was reviewed as a whole for crashes,
-leaks and hidden bugs before release (this document). The design notes and decisions are kept
-in `CLAUDE.md`.
+The code was written with AI assistance (Claude), under the developer's direction: every
+feature was designed, played and checked in game step by step, visual changes went through
+several rounds of feedback, and the developer went through the codebase to understand how it
+works. Before release the code was reviewed as a whole for crashes, leaks and hidden bugs
+(this document). How the code is organized is in [architecture.md](architecture.md); the
+design notes and decisions are kept in `CLAUDE.md`.
 
 ## What the mod touches in the game
 - **Two PlayLayer hooks**, `levelComplete` and `destroyPlayer` (`src/main.cpp`). Both call the
@@ -97,6 +98,7 @@ in `CLAUDE.md`.
 - Screen shapes: 16:9, 16:10 and 4:3 windows. Texture quality: High and Low.
 - `tools/check-campaigns.ps1 -Online`: all 181 levels exist and are rated demons as expected.
 - Two code reviews of every file: hooks, timing and saves; memory, textures, resources and UI.
+- Compiler warnings: the mod's own files build without warnings at `/W4` (Clang).
 
 ## Not tested yet
 - Old or integrated GPUs (render texture failures are handled without crashing, but an

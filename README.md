@@ -62,7 +62,11 @@ More roads are coming.
 
 ## How it was made
 
-This mod was developed with AI assistance (Claude) for speed. Every feature was designed, played and tested in game by the developer, visual work went through several rounds of feedback, and the code was reviewed as a whole for crashes, leaks and hidden bugs before release. See [docs/stability.md](docs/stability.md) for how it stays stable and what was tested. `CLAUDE.md` holds the design notes used during development.
+The code was written with AI assistance (Claude), under my direction. I designed every system and screen, played every road and feature in game, refined the visuals over many rounds of feedback, and went through the codebase myself to understand how it works. Before release the whole codebase was reviewed for stability: the game hooks, memory and textures, save safety, compatibility with other mods and different screen sizes.
+
+- [docs/architecture.md](docs/architecture.md): how the code is organized and how data flows through it.
+- [docs/stability.md](docs/stability.md): how the mod stays safe in the game, what was tested, and what is known.
+- `CLAUDE.md`: the design notes and decisions kept during development.
 
 ## Building from source
 

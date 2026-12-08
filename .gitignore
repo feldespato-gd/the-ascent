@@ -1,2 +1,9 @@
 build/
-tools/data/gddl-cache/
+
+# Level data for the campaign tools: the GDDL dump (tools/dump-gddl.ps1), API cache and
+# suggestion outputs. Generated locally, not needed to build the mod.
+tools/data/
+
+# Planning notes for future and retired campaigns (kept locally).
+docs/campaign-ideas.md
+docs/retired-campaigns.md
