@@ -1,15 +1,32 @@
 # Stability, performance and testing
 
-How The Ascent stays safe and light in the game, how it was tested, and what is known. For
-reviewers and for future changes. Written after a full review of the code (December 2026),
-with the fixes it led to.
+How The Ascent stays safe and light in the game, how it was tested, and what is known. Written
+after a full review of the code (December 2026), with the fixes it led to. Useful for anyone
+reading the code or changing it.
+
+## In short
+- **Three hooks, all of them calling the original:** the Create menu (to add the button) and
+  `PlayLayer::levelComplete` / `destroyPlayer` (to record campaign stars and checkpoints).
+  Everything else is the mod's own screens.
+- **No network requests of its own.** Levels open through GD's own level browser.
+- **GD's save is only read, never written.** The mod keeps its stars and claims in its own
+  Geode save data.
+- **Nothing to corrupt:** XP, ranks, mastery and medals are computed from progress each time,
+  never stored. Claims are never deleted, so updates can't cost progress.
+- **Careful with cheat mods:** a campaign star needs GD's own saved completion, so safe mode
+  gives none, and noclip doesn't count as a death toward checkpoints.
+- **Light:** nothing heavy runs per frame. Background particles, the beat card, the unlock
+  animation and sounds can be turned off in the settings.
+
+The details follow.
 
 ## How it was made
 The code was mostly written with AI assistance (Claude), under the developer's direction:
 every feature was designed, played and checked in game step by step, visual changes went
-through several rounds of feedback, and the codebase has been closely read and reviewed. Before release the code was reviewed as a whole for crashes, leaks and hidden bugs
-(this document). How the code is organized is in [architecture.md](architecture.md); the
-design notes and decisions are kept in `CLAUDE.md`.
+through several rounds of feedback, and the codebase has been closely read and reviewed.
+Before release the code was reviewed as a whole for crashes, leaks and hidden bugs (this
+document). How the code is organized is in [architecture.md](architecture.md); the design
+notes and decisions are kept in `CLAUDE.md`.
 
 ## What the mod touches in the game
 - **Two PlayLayer hooks**, `levelComplete` and `destroyPlayer` (`src/main.cpp`). Both call the
@@ -99,7 +116,10 @@ design notes and decisions are kept in `CLAUDE.md`.
 - Two code reviews of every file: hooks, timing and saves; memory, textures, resources and UI.
 - Compiler warnings: the mod's own files build without warnings at `/W4` (Clang).
 
-## Not tested yet
+## Not tested yet (help welcome)
+If you try the mod in any of these setups, a report in the
+[issues](https://github.com/feldespato-gd/the-ascent/issues) is very welcome.
+
 - Old or integrated GPUs (render texture failures are handled without crashing, but an
   effect could be missing).
 - Combinations with many other mods at once (the common cheat and level-browser mods were
@@ -107,7 +127,7 @@ design notes and decisions are kept in `CLAUDE.md`.
 - Very long sessions while watching memory (screens free their textures when they close).
 - Ultrawide (21:9) screens, beyond the layout rules.
 
-## Known, accepted
+## Known limitations
 - If a player leaves the end screen within 0.6 s of beating a level and GD saved the completion
   late, the second star check is skipped. The first check, right at completion, usually
   already gave the star.

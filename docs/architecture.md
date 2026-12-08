@@ -1,28 +1,45 @@
 # Architecture
 
-How the code is organized and how data moves through it. For safety, saves and testing, see
-[stability.md](stability.md).
+A short tour of the code: how it is organized and how data moves through it. For what the mod
+touches in the game, saves and testing, see [stability.md](stability.md).
 
 ## Overview
 The Ascent adds its own screens to Geometry Dash and reads the player's progress from GD
 itself. It stores very little: everything shown (XP, rank, mastery, medals) is computed from
 GD's completions plus a few claims the mod saves.
 
+```mermaid
+flowchart TD
+    def["tools/campaigns/*.def.json<br/>campaign definitions, written by hand"]
+    res["resources/*.json<br/>generated campaign data, packed with the mod"]
+    model["Campaign / Chapter / Level<br/>in-memory model, read-only after loading"]
+    gd[("GD's own save<br/>beaten levels, best %, coins")]
+    own[("The mod's save<br/>stars and claims")]
+    calc["Progress.cpp / Medals.cpp<br/>XP, ranks, mastery, medals, computed on demand"]
+    ui["Screens and popups<br/>rebuilt in onEnter"]
+
+    def -->|"tools/build-campaign.ps1<br/>names, creators and difficulty from the GD servers, tiers from GDDL"| res
+    res -->|"getCampaigns() in Campaign.cpp"| model
+    model --> calc
+    gd -.->|read only| calc
+    own --> calc
+    calc --> ui
 ```
-tools/campaigns/<id>.def.json      campaign definitions (hand-written, the source of truth)
-        |  tools/build-campaign.ps1 (names, creators, difficulty from the GD servers, tiers from GDDL)
-        v
-resources/<id>.json                 generated campaign data, packed with the mod
-        |  Campaign.cpp: getCampaigns() loads them on first use
-        v
-Campaign / Chapter / Level          in-memory model (read-only after loading)
-        |  + GD's saved progress (GameStatsManager, GameLevelManager)
-        v
-Progress.cpp / Medals.cpp           XP, ranks, mastery, achievements, medals (computed on demand)
-        |
-        v
-Screens and popups                  rebuilt in onEnter, so they always show current progress
-```
+
+## Where to start
+A suggested reading order, from the entry points inward:
+
+1. **`src/main.cpp`** (about 150 lines): everything the mod hooks in the game. The Create menu
+   button and the two `PlayLayer` hooks that record campaign stars and checkpoints.
+2. **`src/Campaign.hpp` / `Campaign.cpp`**: the data model and how campaigns load, plus the
+   unlock rules.
+3. **`src/Progress.hpp` / `Progress.cpp`**: the rules of the game: XP, ranks, mastery,
+   achievements, checkpoints and coins, and how claims are saved.
+4. **`src/Notify.cpp`**: the card shown after beating a level, a small example of how progress
+   is compared before and after.
+5. **`src/CampaignMapLayer.cpp`**: a full screen, built from the pieces above.
+6. **`src/styles/StyleKit.hpp`**, then one style such as `Inferno.cpp`: how each campaign gets
+   its own look.
 
 ## Source layout
 
