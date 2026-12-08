@@ -25,7 +25,7 @@ int chapterBonusXP(Chapter const& chapter) {
     return std::max(100, roundTo(sum * .25, 10));
 }
 
-int campaignBonusXP(Campaign const& campaign) {
+int campaignBonusXP(Campaign const&) { // the same for every campaign
     return 2500;
 }
 

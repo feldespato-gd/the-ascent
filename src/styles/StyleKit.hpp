@@ -18,7 +18,7 @@ public:
     virtual ~Style() = default;
 
     // Decorations behind the map nodes. goal = position of the finale node, or {-1, -1}.
-    virtual void addMapDecor(cocos2d::CCNode* node, Theme const& theme, cocos2d::CCPoint goal) const {}
+    virtual void addMapDecor(cocos2d::CCNode* /*node*/, Theme const& /*theme*/, cocos2d::CCPoint /*goal*/) const {}
     // One stretch of the road between two chapters (default: GD's path dots, see drawDots).
     virtual void drawPath(cocos2d::CCDrawNode* draw, Line const& line, bool traveled, Theme const& theme) const;
     // Color of the traveled road dots (default: the theme's primary, a touch lighter).
@@ -28,10 +28,10 @@ public:
     // Animated marker around the current chapter node (default: a turning ring of dashes).
     virtual cocos2d::CCNode* createCurrentMarker(Theme const& theme) const;
     // Small decorations inside a campaign card.
-    virtual void addCardDecor(cocos2d::CCNode* card, Theme const& theme, cocos2d::CCSize size) const {}
+    virtual void addCardDecor(cocos2d::CCNode* /*card*/, Theme const& /*theme*/, cocos2d::CCSize /*size*/) const {}
     // Decorations behind the chapter screen: a lighter version of the map look around the level
     // panel. goal = center of the goal face on a finale screen, or {-1, -1} on a level list.
-    virtual void addScreenDecor(cocos2d::CCNode* node, Theme const& theme, cocos2d::CCPoint goal) const {}
+    virtual void addScreenDecor(cocos2d::CCNode* /*node*/, Theme const& /*theme*/, cocos2d::CCPoint /*goal*/) const {}
 };
 
 std::unique_ptr<Style> makeDefaultStyle();

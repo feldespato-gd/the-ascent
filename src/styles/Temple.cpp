@@ -192,7 +192,7 @@ CCDrawNode* createStair(float width, float stepH, int steps) {
 
 class TempleStyle : public Style {
 public:
-    void addMapDecor(CCNode* node, Theme const& theme, CCPoint goal) const override {
+    void addMapDecor(CCNode* node, Theme const&, CCPoint goal) const override {
         // Night at the temple: dark above and below, the temple on the hill behind the goal with
         // a cold light behind it and a brazier on each side, a tall column framing each edge of the
         // screen, fog along the bottom.
@@ -220,14 +220,14 @@ public:
     }
 
     // The road is lit where you've walked (white) and dark stone ahead.
-    void drawPath(CCDrawNode* draw, Line const& line, bool traveled, Theme const& theme) const override {
+    void drawPath(CCDrawNode* draw, Line const& line, bool traveled, Theme const&) const override {
         if (traveled) drawDots(draw, line, 11.f, 8.f, { 236, 238, 248 }, 255, 2.4f);
         else drawDots(draw, line, 11.f, 7.f, { 96, 96, 110 }, 255);
     }
 
     ccColor3B pathColor(Theme const&) const override { return { 236, 238, 248 }; }
 
-    void addCardDecor(CCNode* card, Theme const& theme, CCSize size) const override {
+    void addCardDecor(CCNode* card, Theme const&, CCSize size) const override {
         // Dark stone: nearly black, a column on each side, the stair at the bottom with a pale
         // brazier on each side of it, a cold light behind the goal (centered 44 up the banner)
         // and the Greek key turning around it, fog and ash.
@@ -268,7 +268,7 @@ public:
         }
     }
 
-    void addScreenDecor(CCNode* node, Theme const& theme, CCPoint goal) const override {
+    void addScreenDecor(CCNode* node, Theme const&, CCPoint goal) const override {
         // The columns framing the level panel, fog low, dark above. On the finale, the Greek key
         // turns around the goal in a cold light, a brazier burning on each side.
         auto win = CCDirector::get()->getWinSize();
