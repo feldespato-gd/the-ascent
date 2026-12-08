@@ -113,7 +113,7 @@ bool ProgressPopup::init(size_t campaign, std::function<void()> onChange, Reward
         arrow->setScale(.6f);
         arrow->m_baseScale = .6f;
         arrow->setPosition({ dir < 0 ? -8.f : width + 8.f, height / 2 });
-        arrow->setID(dir < 0 ? "prev-page" : "next-page"_spr);
+        arrow->setID(dir < 0 ? "prev-page"_spr : "next-page"_spr);
         m_buttonMenu->addChild(arrow);
     }
 
