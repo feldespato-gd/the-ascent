@@ -1,0 +1,656 @@
+{
+    "id":  "journey",
+    "name":  "The Long Climb",
+    "subtitle":  "Road to Without U",
+    "description":  "Every GDDL tier from 1 to 20, one chapter each: beat the goal number of each tier and climb, page by page, from easy demons to your first extreme.",
+    "theme":  {
+                  "primary":  [
+                                  150,
+                                  160,
+                                  255
+                              ],
+                  "secondary":  [
+                                    20,
+                                    20,
+                                    50
+                                ],
+                  "background":  2,
+                  "backgroundColor":  [
+                                          26,
+                                          28,
+                                          80
+                                      ],
+                  "direction":  "up",
+                  "particles":  "embers",
+                  "style":  "default",
+                  "layout":  "rows",
+                  "font":  "bigFont.fnt",
+                  "accent":  [
+                                 255,
+                                 210,
+                                 110
+                             ],
+                  "panel":  [
+                                34,
+                                30,
+                                70
+                            ]
+              },
+    "pages":  [
+                  {
+                      "name":  "Easy Demons",
+                      "subtitle":  "Tiers 1-5",
+                      "theme":  {
+                                    "primary":  [
+                                                    120,
+                                                    190,
+                                                    255
+                                                ],
+                                    "backgroundColor":  [
+                                                            10,
+                                                            16,
+                                                            38
+                                                        ],
+                                    "accent":  [
+                                                   180,
+                                                   225,
+                                                   255
+                                               ],
+                                    "panel":  [
+                                                  18,
+                                                  26,
+                                                  52
+                                              ],
+                                    "particles":  "embers"
+                                }
+                  },
+                  {
+                      "name":  "Medium Demons",
+                      "subtitle":  "Tiers 6-10",
+                      "theme":  {
+                                    "primary":  [
+                                                    150,
+                                                    160,
+                                                    255
+                                                ],
+                                    "backgroundColor":  [
+                                                            22,
+                                                            24,
+                                                            66
+                                                        ],
+                                    "accent":  [
+                                                   200,
+                                                   205,
+                                                   255
+                                               ],
+                                    "panel":  [
+                                                  26,
+                                                  28,
+                                                  66
+                                              ],
+                                    "particles":  "embers"
+                                }
+                  },
+                  {
+                      "name":  "Hard Demons",
+                      "subtitle":  "Tiers 11-15",
+                      "theme":  {
+                                    "primary":  [
+                                                    200,
+                                                    150,
+                                                    255
+                                                ],
+                                    "backgroundColor":  [
+                                                            50,
+                                                            32,
+                                                            92
+                                                        ],
+                                    "accent":  [
+                                                   225,
+                                                   200,
+                                                   255
+                                               ],
+                                    "panel":  [
+                                                  40,
+                                                  28,
+                                                  72
+                                              ],
+                                    "particles":  "embers"
+                                }
+                  },
+                  {
+                      "name":  "Insane Demons",
+                      "subtitle":  "Tiers 16-20",
+                      "theme":  {
+                                    "primary":  [
+                                                    255,
+                                                    150,
+                                                    200
+                                                ],
+                                    "backgroundColor":  [
+                                                            100,
+                                                            52,
+                                                            100
+                                                        ],
+                                    "accent":  [
+                                                   255,
+                                                   200,
+                                                   225
+                                               ],
+                                    "panel":  [
+                                                  60,
+                                                  30,
+                                                  62
+                                              ],
+                                    "particles":  "embers"
+                                }
+                  },
+                  {
+                      "name":  "The Extreme",
+                      "subtitle":  "Your first extreme",
+                      "theme":  {
+                                    "primary":  [
+                                                    255,
+                                                    210,
+                                                    110
+                                                ],
+                                    "backgroundColor":  [
+                                                            140,
+                                                            96,
+                                                            52
+                                                        ],
+                                    "accent":  [
+                                                   255,
+                                                   235,
+                                                   170
+                                               ],
+                                    "panel":  [
+                                                  64,
+                                                  44,
+                                                  26
+                                              ],
+                                    "particles":  "embers"
+                                }
+                  }
+              ],
+    "chapters":  [
+                     {
+                         "name":  "Tier 1",
+                         "subtitle":  "Easy Demons",
+                         "page":  0,
+                         "goal":  20,
+                         "description":  "The first rung. Every climb starts here. Beat 20 of these 30 tier 1 demons, any you like.",
+                         "levels":  [
+                                        114323163,
+                                        112201493,
+                                        138810051,
+                                        138000693,
+                                        128272104,
+                                        117007968,
+                                        109432148,
+                                        113126362,
+                                        120929199,
+                                        68790607,
+                                        114222375,
+                                        120957525,
+                                        107968410,
+                                        86962653,
+                                        90369172,
+                                        129147497,
+                                        116243793,
+                                        81451870,
+                                        81155420,
+                                        124818001,
+                                        112425452,
+                                        123388403,
+                                        116520101,
+                                        146118499,
+                                        67067298,
+                                        74217160,
+                                        129525903,
+                                        120893454,
+                                        131091804,
+                                        124628749
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 2",
+                         "subtitle":  "Easy Demons",
+                         "page":  0,
+                         "goal":  20,
+                         "description":  "Getting used to the height. Beat 20 of these 30 tier 2 demons, any you like.",
+                         "levels":  [
+                                        81391957,
+                                        112992727,
+                                        104739733,
+                                        83158255,
+                                        83945032,
+                                        125383562,
+                                        130427166,
+                                        90629600,
+                                        80688784,
+                                        113315002,
+                                        128446426,
+                                        127602122,
+                                        92658106,
+                                        122299385,
+                                        140710761,
+                                        137087662,
+                                        140226997,
+                                        113246934,
+                                        104203558,
+                                        131124683,
+                                        59530698,
+                                        110695801,
+                                        94759343,
+                                        79691289,
+                                        112023345,
+                                        139469097,
+                                        127117143,
+                                        61522604,
+                                        136796102,
+                                        136105975
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 3",
+                         "subtitle":  "Easy Demons",
+                         "page":  0,
+                         "goal":  20,
+                         "description":  "Steady steps. Beat 20 of these 30 tier 3 demons, any you like.",
+                         "levels":  [
+                                        91817583,
+                                        97076118,
+                                        129826121,
+                                        112775588,
+                                        97493518,
+                                        110769048,
+                                        95348970,
+                                        112525002,
+                                        126816216,
+                                        96973689,
+                                        109558636,
+                                        116909779,
+                                        87194709,
+                                        89652282,
+                                        108962721,
+                                        97190089,
+                                        112095571,
+                                        103937110,
+                                        117265082,
+                                        123446731,
+                                        97064861,
+                                        75387502,
+                                        103773969,
+                                        109314619,
+                                        106457965,
+                                        58462068,
+                                        96262991,
+                                        130073924,
+                                        139579791,
+                                        92102614
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 4",
+                         "subtitle":  "Easy Demons",
+                         "page":  0,
+                         "goal":  20,
+                         "description":  "The easy demons start to bite. Beat 20 of these 30 tier 4 demons, any you like.",
+                         "levels":  [
+                                        129420973,
+                                        95789062,
+                                        119536495,
+                                        110774001,
+                                        56726218,
+                                        126978762,
+                                        117023529,
+                                        73012124,
+                                        127803984,
+                                        118586506,
+                                        114755890,
+                                        127833662,
+                                        89666170,
+                                        111644482,
+                                        95506191,
+                                        107179776,
+                                        64347494,
+                                        111550678,
+                                        83290622,
+                                        93129312,
+                                        138167878,
+                                        92730302,
+                                        115312627,
+                                        116805809,
+                                        83593349,
+                                        130551175,
+                                        113021151,
+                                        128497587,
+                                        118131965,
+                                        114598466
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 5",
+                         "subtitle":  "Easy Demons",
+                         "page":  0,
+                         "goal":  20,
+                         "description":  "The top of the easy demons. Beat 20 of these 30 tier 5 demons, any you like.",
+                         "levels":  [
+                                        79484722,
+                                        87490309,
+                                        90185533,
+                                        110535166,
+                                        129128310,
+                                        111112593,
+                                        115950637,
+                                        83108698,
+                                        83474906,
+                                        89152238,
+                                        139223450,
+                                        61881279,
+                                        91608434,
+                                        91146993,
+                                        73584866,
+                                        117268683,
+                                        121087325,
+                                        138863895,
+                                        63545759,
+                                        68433206,
+                                        89278986,
+                                        74091561,
+                                        81611247,
+                                        94817502,
+                                        94147402,
+                                        136131790,
+                                        96457938,
+                                        127624647,
+                                        109411209,
+                                        94862304
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 6",
+                         "subtitle":  "Medium Demons",
+                         "page":  1,
+                         "goal":  10,
+                         "description":  "Medium demons: a new page. Beat 10 of these 15 tier 6 demons, any you like.",
+                         "levels":  [
+                                        94237405,
+                                        122968809,
+                                        138343101,
+                                        99905276,
+                                        139909378,
+                                        95806581,
+                                        93378889,
+                                        67863193,
+                                        86665617,
+                                        90241484,
+                                        85457952,
+                                        120892979,
+                                        56490361,
+                                        90849702,
+                                        122736655
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 7",
+                         "subtitle":  "Medium Demons",
+                         "page":  1,
+                         "goal":  10,
+                         "description":  "Finding your rhythm. Beat 10 of these 15 tier 7 demons, any you like.",
+                         "levels":  [
+                                        119782804,
+                                        82575128,
+                                        111166788,
+                                        105231248,
+                                        81580511,
+                                        90430947,
+                                        90670001,
+                                        96226630,
+                                        112149591,
+                                        113659663,
+                                        112469841,
+                                        114277968,
+                                        76107756,
+                                        64582461,
+                                        126936394
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 8",
+                         "subtitle":  "Medium Demons",
+                         "page":  1,
+                         "goal":  10,
+                         "description":  "Longer, tighter, harder. Beat 10 of these 15 tier 8 demons, any you like.",
+                         "levels":  [
+                                        92339490,
+                                        130288302,
+                                        105645745,
+                                        96321052,
+                                        93269697,
+                                        97978158,
+                                        111205474,
+                                        119098096,
+                                        136107496,
+                                        127608168,
+                                        136250757,
+                                        97990129,
+                                        93933817,
+                                        90005191,
+                                        78923997
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 9",
+                         "subtitle":  "Medium Demons",
+                         "page":  1,
+                         "goal":  10,
+                         "description":  "Mediums at their meanest. Beat 10 of these 15 tier 9 demons, any you like.",
+                         "levels":  [
+                                        123911049,
+                                        82363775,
+                                        128719659,
+                                        117389317,
+                                        125352432,
+                                        138156041,
+                                        88261400,
+                                        112102035,
+                                        64913045,
+                                        110158754,
+                                        144724075,
+                                        122008164,
+                                        56662154,
+                                        94167855,
+                                        86005813
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 10",
+                         "subtitle":  "Medium Demons",
+                         "page":  1,
+                         "goal":  10,
+                         "description":  "Where hard demons begin. Beat 10 of these 15 tier 10 demons, any you like.",
+                         "levels":  [
+                                        89713477,
+                                        93320781,
+                                        93103285,
+                                        81888299,
+                                        127395809,
+                                        111882388,
+                                        121251305,
+                                        91534923,
+                                        71476721,
+                                        106816210,
+                                        87580114,
+                                        88990358,
+                                        136107493,
+                                        89606625,
+                                        126258059
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 11",
+                         "subtitle":  "Hard Demons",
+                         "page":  2,
+                         "goal":  5,
+                         "description":  "Hard demons: a new page. Beat 5 of these 8 tier 11 demons, any you like.",
+                         "levels":  [
+                                        92891999,
+                                        103537789,
+                                        121443336,
+                                        114516392,
+                                        81655996,
+                                        22300473,
+                                        89208230,
+                                        135329107
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 12",
+                         "subtitle":  "Hard Demons",
+                         "page":  2,
+                         "goal":  5,
+                         "description":  "Real consistency now. Beat 5 of these 8 tier 12 demons, any you like.",
+                         "levels":  [
+                                        110223538,
+                                        130447758,
+                                        125561948,
+                                        90049478,
+                                        122993691,
+                                        138268336,
+                                        62434757,
+                                        90882513
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 13",
+                         "subtitle":  "Hard Demons",
+                         "page":  2,
+                         "goal":  5,
+                         "description":  "Halfway up the ladder. Beat 5 of these 8 tier 13 demons, any you like.",
+                         "levels":  [
+                                        115600926,
+                                        119036426,
+                                        78361312,
+                                        113985283,
+                                        117550673,
+                                        108096074,
+                                        113281532,
+                                        115205156
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 14",
+                         "subtitle":  "Hard Demons",
+                         "page":  2,
+                         "goal":  5,
+                         "description":  "The hards that feel like insanes. Beat 5 of these 8 tier 14 demons, any you like.",
+                         "levels":  [
+                                        126553356,
+                                        93352808,
+                                        105920590,
+                                        106883994,
+                                        128078478,
+                                        83033849,
+                                        82373243,
+                                        114854864
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 15",
+                         "subtitle":  "Hard Demons",
+                         "page":  2,
+                         "goal":  5,
+                         "description":  "The edge of insane. Beat 5 of these 8 tier 15 demons, any you like.",
+                         "levels":  [
+                                        94896515,
+                                        87307503,
+                                        106118967,
+                                        91937002,
+                                        78528225,
+                                        93077274,
+                                        92704715,
+                                        79270749
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 16",
+                         "subtitle":  "Insane Demons",
+                         "page":  3,
+                         "goal":  2,
+                         "description":  "Insane demons: a new page. Beat 2 of these 4 tier 16 demons, any you like.",
+                         "levels":  [
+                                        113018329,
+                                        87932531,
+                                        105818208,
+                                        81091186
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 17",
+                         "subtitle":  "Insane Demons",
+                         "page":  3,
+                         "goal":  2,
+                         "description":  "Fewer levels, longer fights. Beat 2 of these 4 tier 17 demons, any you like.",
+                         "levels":  [
+                                        123709270,
+                                        97001775,
+                                        86940174,
+                                        93698697
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 18",
+                         "subtitle":  "Insane Demons",
+                         "page":  3,
+                         "goal":  2,
+                         "description":  "Close to the top. Beat 2 of these 4 tier 18 demons, any you like.",
+                         "levels":  [
+                                        84064573,
+                                        90852190,
+                                        71920375,
+                                        96189372
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 19",
+                         "subtitle":  "Insane Demons",
+                         "page":  3,
+                         "goal":  2,
+                         "description":  "The air gets thin. Beat 2 of these 4 tier 19 demons, any you like.",
+                         "levels":  [
+                                        81043147,
+                                        94320862,
+                                        91054490,
+                                        118184491
+                                    ]
+                     },
+                     {
+                         "name":  "Tier 20",
+                         "subtitle":  "Insane Demons",
+                         "page":  3,
+                         "goal":  2,
+                         "description":  "The last step before the extreme. Beat 2 of these 4 tier 20 demons, any you like.",
+                         "levels":  [
+                                        94077076,
+                                        78873287,
+                                        68051532,
+                                        118026710
+                                    ]
+                     },
+                     {
+                         "name":  "Without U",
+                         "subtitle":  "The Extreme",
+                         "page":  4,
+                         "finale":  true,
+                         "description":  "Your first extreme demon. Everything before was training for this.",
+                         "levels":  [
+                                        119259720
+                                    ]
+                     }
+                 ],
+    "quests":  [
+
+               ]
+}

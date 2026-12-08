@@ -1,0 +1,94 @@
+{
+    "id": "inferno",
+    "name": "Inferno",
+    "subtitle": "Road to Nine Circles",
+    "description": "Twenty-four wave-heavy demons down eight circles of hell, then Zobros' Nine Circles in the ninth.",
+    "theme": {
+        "primary": [255, 70, 40],
+        "secondary": [120, 0, 20],
+        "background": 14,
+        "backgroundColor": [90, 10, 20],
+        "direction": "down",
+        "particles": "embers",
+        "style": "inferno",
+        "layout": "funnel",
+        "font": "gjFont26.fnt",
+        "accent": [255, 200, 70],
+        "panel": [150, 35, 30]
+    },
+    "medals": {
+        "complete": { "name": "Down to the Ninth", "description": "Complete Inferno, down to Nine Circles" },
+        "perfect": { "name": "Unburnt", "description": "Earn every campaign star in Inferno" }
+    },
+    "mastery": ["Sinner", "Damned", "Firebrand", "Pyromancer", "Hellknight", "Archdemon", "Hellborn"],
+    "chapters": [
+        {
+            "name": "Limbo",
+            "subtitle": "The First Circle",
+            "description": "Where every descent begins. Easy demons and the road's first waves.",
+            "levels": [70680001, 131124683, 11317271]
+        },
+        {
+            "name": "Lust",
+            "subtitle": "The Second Circle",
+            "description": "Swept up in the storm: ship through the flames, waves in between.",
+            "levels": [47770907, 59814979, 7116121]
+        },
+        {
+            "name": "Gluttony",
+            "subtitle": "The Third Circle",
+            "description": "More, longer, darker. Waves until they feel natural.",
+            "levels": [100326609, 57395071, 57066554]
+        },
+        {
+            "name": "Greed",
+            "subtitle": "The Fourth Circle",
+            "description": "Faster waves, tighter gaps, and the first of the circle levels.",
+            "levels": [8660411, 57886604, 72810041]
+        },
+        {
+            "name": "Wrath",
+            "subtitle": "The Fifth Circle",
+            "description": "Circles within circles, and the road's first medium demon.",
+            "levels": [78964835, 110959028, 94604704]
+        },
+        {
+            "name": "Heresy",
+            "subtitle": "The Sixth Circle",
+            "description": "Burning tombs. Medium demons and straight-fly waves.",
+            "levels": [95045278, 114277968, 59359353]
+        },
+        {
+            "name": "Violence",
+            "subtitle": "The Seventh Circle",
+            "description": "The river of blood. Harder mediums, closer to Nine Circles' pace.",
+            "levels": [78774686, 48598746, 25706351]
+        },
+        {
+            "name": "Fraud",
+            "subtitle": "The Eighth Circle",
+            "description": "Nothing is what it seems. The last test before the ninth circle.",
+            "levels": [55232307, 8693225, 26727028]
+        },
+        {
+            "name": "Treachery",
+            "subtitle": "The Ninth Circle",
+            "description": "Nine Circles, by Zobros. The frozen heart of hell.",
+            "finale": true,
+            "levels": [4284013]
+        }
+    ],
+    "quests": [
+        { "id": "first-demon", "name": "Abandon All Hope", "description": "Beat your first demon in this campaign", "type": "beat_count", "count": 1, "xp": 100 },
+        { "id": "first-chapter", "name": "Lost Souls", "description": "Clear Limbo", "type": "clear_chapter", "chapter": 1, "xp": 150 },
+        { "id": "demons-10", "name": "Deeper Down", "description": "Beat 10 demons in this campaign", "type": "beat_count", "count": 10, "xp": 300 },
+        { "id": "circles", "name": "Circle Collector", "description": "Beat ZXCircleS, SemiCircles, Neuf Cercles and Stella Circulos", "type": "beat_levels", "ids": [72810041, 78964835, 110959028, 94604704], "xp": 500 },
+        { "id": "halfway", "name": "Halfway to Hell", "description": "Clear Wrath", "type": "clear_chapter", "chapter": 5, "xp": 400 },
+        { "id": "mediums-5", "name": "Turning Up the Heat", "description": "Beat 5 medium demons", "type": "beat_difficulty", "difficulty": "medium", "count": 5, "xp": 400 },
+        { "id": "hells", "name": "Hell Tour", "description": "Beat Blue Hell, HELLFIRE and HeLL", "type": "beat_levels", "ids": [11317271, 59814979, 25706351], "xp": 500 },
+        { "id": "before-goal", "name": "No Way Back", "description": "Beat all 24 demons before the goal", "type": "beat_count", "count": 24, "xp": 1000 },
+        { "id": "hell-coins", "name": "Hell's Toll", "description": "Collect 2 coins in HeLL", "type": "collect_coins", "ids": [25706351], "count": 2, "xp": 300 },
+        { "id": "nine-circles-coin", "name": "Treasure of the Pit", "description": "Collect a coin in Nine Circles", "type": "collect_coins", "ids": [4284013], "count": 1, "xp": 600 },
+        { "id": "goal", "name": "Escape from Hell", "description": "Beat Nine Circles", "type": "clear_campaign", "xp": 2000 }
+    ]
+}

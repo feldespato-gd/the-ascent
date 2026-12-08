@@ -1,0 +1,89 @@
+{
+    "id": "breakpoint",
+    "name": "Breakpoint",
+    "subtitle": "Road to Supersonic",
+    "description": "Twenty-eight fast, chokepoint-heavy demons from the runway to the sound barrier, with ZenthicAlpha's levels along the way. Then Supersonic.",
+    "theme": {
+        "primary": [90, 170, 255],
+        "secondary": [10, 25, 70],
+        "background": 33,
+        "backgroundColor": [22, 40, 100],
+        "direction": "up",
+        "particles": "none",
+        "style": "sonic",
+        "layout": "soundwave",
+        "font": "gjFont56.fnt",
+        "accent": [255, 160, 60],
+        "panel": [30, 60, 140]
+    },
+    "medals": {
+        "complete": { "name": "Faster Than Sound", "description": "Complete Breakpoint, up to Supersonic" },
+        "perfect": { "name": "Sonic Boom", "description": "Earn every campaign star in Breakpoint" }
+    },
+    "mastery": ["Cadet", "Wingman", "Pilot", "Ace", "Hotshot", "Voyager", "Starchaser"],
+    "chapters": [
+        {
+            "name": "Ignition",
+            "subtitle": "Boost I",
+            "description": "First boost. Fast easy demons to get used to the speed.",
+            "levels": [3543219, 69139605, 3489868, 129940457]
+        },
+        {
+            "name": "Takeoff",
+            "subtitle": "Boost II",
+            "description": "Off the ground with quick, rushing easy demons.",
+            "levels": [58074935, 61852507, 62014477, 18598146]
+        },
+        {
+            "name": "Climb",
+            "subtitle": "Boost III",
+            "description": "Gaining altitude: the hardest easy demons, then the road's first medium.",
+            "levels": [94795275, 93217777, 72116990, 57550102]
+        },
+        {
+            "name": "Cruise",
+            "subtitle": "Boost IV",
+            "description": "Steady speed through medium demons. Ship and duals start to matter.",
+            "levels": [19791377, 25972857, 34907693, 12379596]
+        },
+        {
+            "name": "Overdrive",
+            "subtitle": "Boost V",
+            "description": "Full throttle: the last mediums, then the first hard demons.",
+            "levels": [8638730, 8999272, 80727197, 91491253]
+        },
+        {
+            "name": "Transonic",
+            "subtitle": "Boost VI",
+            "description": "The air starts to shake. Tighter chokepoints at full speed.",
+            "levels": [58239272, 82015235, 62857306, 39359328]
+        },
+        {
+            "name": "Shockwave",
+            "subtitle": "Boost VII",
+            "description": "Right below the barrier: the hardest hard demons, then the first insane.",
+            "levels": [91174799, 20741977, 15855959, 89749830]
+        },
+        {
+            "name": "Supersonic",
+            "subtitle": "The Barrier",
+            "description": "Supersonic, by ZenthicAlpha. Break the sound barrier.",
+            "finale": true,
+            "levels": [4706930]
+        }
+    ],
+    "quests": [
+        { "id": "first-demon", "name": "Engines On", "description": "Beat your first demon in this campaign", "type": "beat_count", "count": 1, "xp": 100 },
+        { "id": "first-chapter", "name": "Wheels Up", "description": "Clear Ignition", "type": "clear_chapter", "chapter": 1, "xp": 150 },
+        { "id": "demons-10", "name": "Picking Up Speed", "description": "Beat 10 demons in this campaign", "type": "beat_count", "count": 10, "xp": 300 },
+        { "id": "mediums-5", "name": "Autopilot", "description": "Beat 5 medium demons", "type": "beat_difficulty", "difficulty": "medium", "count": 5, "xp": 400 },
+        { "id": "rush", "name": "Rush Hour", "description": "Beat Pipe Rush II, Endorphin Rush and Acid Rush", "type": "beat_levels", "ids": [69139605, 18598146, 39359328], "xp": 600 },
+        { "id": "halfway", "name": "Top Gear", "description": "Clear Cruise", "type": "clear_chapter", "chapter": 4, "xp": 500 },
+        { "id": "hards-5", "name": "Redline", "description": "Beat 5 hard demons", "type": "beat_difficulty", "difficulty": "hard", "count": 5, "xp": 700 },
+        { "id": "zenthic", "name": "ZenthicAlpha's Hangar", "description": "Beat all four ZenthicAlpha levels on the way", "type": "beat_levels", "ids": [3543219, 3489868, 8999272, 80727197], "xp": 800 },
+        { "id": "before-goal", "name": "On the Edge", "description": "Beat all 28 demons before the goal", "type": "beat_count", "count": 28, "xp": 1200 },
+        { "id": "saturn-v-coins", "name": "Rocket Fuel", "description": "Collect 2 coins in Saturn V", "type": "collect_coins", "ids": [34907693], "count": 2, "xp": 300 },
+        { "id": "supersonic-coin", "name": "Sonic Souvenir", "description": "Collect a coin in Supersonic", "type": "collect_coins", "ids": [4706930], "count": 1, "xp": 800 },
+        { "id": "goal", "name": "Barrier Broken", "description": "Beat Supersonic", "type": "clear_campaign", "xp": 2500 }
+    ]
+}

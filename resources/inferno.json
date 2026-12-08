@@ -1,0 +1,461 @@
+{
+    "id":  "inferno",
+    "name":  "Inferno",
+    "subtitle":  "Road to Nine Circles",
+    "description":  "Twenty-four wave-heavy demons down eight circles of hell, then Zobros\u0027 Nine Circles in the ninth.",
+    "theme":  {
+                  "primary":  [
+                                  255,
+                                  70,
+                                  40
+                              ],
+                  "secondary":  [
+                                    120,
+                                    0,
+                                    20
+                                ],
+                  "background":  14,
+                  "backgroundColor":  [
+                                          90,
+                                          10,
+                                          20
+                                      ],
+                  "direction":  "down",
+                  "particles":  "embers",
+                  "style":  "inferno",
+                  "layout":  "funnel",
+                  "font":  "gjFont26.fnt",
+                  "accent":  [
+                                 255,
+                                 200,
+                                 70
+                             ],
+                  "panel":  [
+                                150,
+                                35,
+                                30
+                            ]
+              },
+    "medals":  {
+                   "complete":  {
+                                    "name":  "Down to the Ninth",
+                                    "description":  "Complete Inferno, down to Nine Circles"
+                                },
+                   "perfect":  {
+                                   "name":  "Unburnt",
+                                   "description":  "Earn every campaign star in Inferno"
+                               }
+               },
+    "mastery":  [
+                    "Sinner",
+                    "Damned",
+                    "Firebrand",
+                    "Pyromancer",
+                    "Hellknight",
+                    "Archdemon",
+                    "Hellborn"
+                ],
+    "chapters":  [
+                     {
+                         "name":  "Limbo",
+                         "subtitle":  "The First Circle",
+                         "description":  "Where every descent begins. Easy demons and the road\u0027s first waves.",
+                         "levels":  [
+                                        {
+                                            "id":  70680001,
+                                            "name":  "Last Abyss",
+                                            "creator":  "TroxxP1",
+                                            "difficulty":  "easy",
+                                            "tier":  1.88,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  131124683,
+                                            "name":  "Special Week",
+                                            "creator":  "Koopazu",
+                                            "difficulty":  "easy",
+                                            "tier":  1.74,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  11317271,
+                                            "name":  "Blue Hell",
+                                            "creator":  "LaZye",
+                                            "difficulty":  "easy",
+                                            "tier":  1.92
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Ship",
+                                        "Wave",
+                                        "Nerve Control"
+                                    ]
+                     },
+                     {
+                         "name":  "Lust",
+                         "subtitle":  "The Second Circle",
+                         "description":  "Swept up in the storm: ship through the flames, waves in between.",
+                         "levels":  [
+                                        {
+                                            "id":  47770907,
+                                            "name":  "Dreamy Abyss",
+                                            "creator":  "f3lixsram",
+                                            "difficulty":  "easy",
+                                            "tier":  2.24,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  59814979,
+                                            "name":  "HELLFIRE",
+                                            "creator":  "SpKale",
+                                            "difficulty":  "easy",
+                                            "tier":  2.93,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  7116121,
+                                            "name":  "Problematic",
+                                            "creator":  "Dhafin",
+                                            "difficulty":  "easy",
+                                            "tier":  3.13,
+                                            "coins":  3
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Ship",
+                                        "Wave",
+                                        "Nerve Control"
+                                    ]
+                     },
+                     {
+                         "name":  "Gluttony",
+                         "subtitle":  "The Third Circle",
+                         "description":  "More, longer, darker. Waves until they feel natural.",
+                         "levels":  [
+                                        {
+                                            "id":  100326609,
+                                            "name":  "The Last Journey",
+                                            "creator":  "SebasuGD",
+                                            "difficulty":  "easy",
+                                            "tier":  3.18
+                                        },
+                                        {
+                                            "id":  57395071,
+                                            "name":  "Hue Effect",
+                                            "creator":  "Zoroa",
+                                            "difficulty":  "easy",
+                                            "tier":  3.2
+                                        },
+                                        {
+                                            "id":  57066554,
+                                            "name":  "Inferno",
+                                            "creator":  "Codex",
+                                            "difficulty":  "easy",
+                                            "tier":  3.35
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Wave",
+                                        "Fast-Paced",
+                                        "Chokepoints"
+                                    ]
+                     },
+                     {
+                         "name":  "Greed",
+                         "subtitle":  "The Fourth Circle",
+                         "description":  "Faster waves, tighter gaps, and the first of the circle levels.",
+                         "levels":  [
+                                        {
+                                            "id":  8660411,
+                                            "name":  "Death Moon ",
+                                            "creator":  "Caustic",
+                                            "difficulty":  "easy",
+                                            "tier":  3.82
+                                        },
+                                        {
+                                            "id":  57886604,
+                                            "name":  "Radioactive Zone",
+                                            "creator":  "Fletzer",
+                                            "difficulty":  "easy",
+                                            "tier":  4.68
+                                        },
+                                        {
+                                            "id":  72810041,
+                                            "name":  "ZXCircleS",
+                                            "creator":  "Wintter",
+                                            "difficulty":  "easy",
+                                            "tier":  4.86
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Wave",
+                                        "Fast-Paced",
+                                        "Nerve Control"
+                                    ]
+                     },
+                     {
+                         "name":  "Wrath",
+                         "subtitle":  "The Fifth Circle",
+                         "description":  "Circles within circles, and the road\u0027s first medium demon.",
+                         "levels":  [
+                                        {
+                                            "id":  78964835,
+                                            "name":  "SemiCircles",
+                                            "creator":  "Abyssinia",
+                                            "difficulty":  "easy",
+                                            "tier":  4.93
+                                        },
+                                        {
+                                            "id":  110959028,
+                                            "name":  "Neuf Cercles",
+                                            "creator":  "Gepsoni4",
+                                            "difficulty":  "easy",
+                                            "tier":  5.07,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  94604704,
+                                            "name":  "Stella Circulos",
+                                            "creator":  "BranSilver",
+                                            "difficulty":  "medium",
+                                            "tier":  6.05
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Wave",
+                                        "Fast-Paced",
+                                        "Chokepoints"
+                                    ]
+                     },
+                     {
+                         "name":  "Heresy",
+                         "subtitle":  "The Sixth Circle",
+                         "description":  "Burning tombs. Medium demons and straight-fly waves.",
+                         "levels":  [
+                                        {
+                                            "id":  95045278,
+                                            "name":  "Halcyon",
+                                            "creator":  "goldenne",
+                                            "difficulty":  "medium",
+                                            "tier":  6.25,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  114277968,
+                                            "name":  "Charge",
+                                            "creator":  "HoolyDuck",
+                                            "difficulty":  "medium",
+                                            "tier":  6.75
+                                        },
+                                        {
+                                            "id":  59359353,
+                                            "name":  "default wave ii",
+                                            "creator":  "bunch",
+                                            "difficulty":  "medium",
+                                            "tier":  6.68,
+                                            "coins":  3
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Nerve Control",
+                                        "Timings",
+                                        "Wave"
+                                    ]
+                     },
+                     {
+                         "name":  "Violence",
+                         "subtitle":  "The Seventh Circle",
+                         "description":  "The river of blood. Harder mediums, closer to Nine Circles\u0027 pace.",
+                         "levels":  [
+                                        {
+                                            "id":  78774686,
+                                            "name":  "Existential Crisis",
+                                            "creator":  "AgusIV",
+                                            "difficulty":  "medium",
+                                            "tier":  6.9
+                                        },
+                                        {
+                                            "id":  48598746,
+                                            "name":  "Psycho Burst",
+                                            "creator":  "qiomiin",
+                                            "difficulty":  "medium",
+                                            "tier":  7.88
+                                        },
+                                        {
+                                            "id":  25706351,
+                                            "name":  "HeLL",
+                                            "creator":  "Serponge",
+                                            "difficulty":  "medium",
+                                            "tier":  8.05,
+                                            "coins":  3
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Wave",
+                                        "Chokepoints",
+                                        "Ship"
+                                    ]
+                     },
+                     {
+                         "name":  "Fraud",
+                         "subtitle":  "The Eighth Circle",
+                         "description":  "Nothing is what it seems. The last test before the ninth circle.",
+                         "levels":  [
+                                        {
+                                            "id":  55232307,
+                                            "name":  "Bass City",
+                                            "creator":  "Sillow",
+                                            "difficulty":  "medium",
+                                            "tier":  8.14,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  8693225,
+                                            "name":  "Chaoz Airflow",
+                                            "creator":  "NiceNike",
+                                            "difficulty":  "medium",
+                                            "tier":  8.93
+                                        },
+                                        {
+                                            "id":  26727028,
+                                            "name":  "InsanitY",
+                                            "creator":  "Serponge",
+                                            "difficulty":  "medium",
+                                            "tier":  8.95,
+                                            "coins":  3
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Wave",
+                                        "Chokepoints",
+                                        "Nerve Control"
+                                    ]
+                     },
+                     {
+                         "name":  "Treachery",
+                         "subtitle":  "The Ninth Circle",
+                         "description":  "Nine Circles, by Zobros. The frozen heart of hell.",
+                         "levels":  [
+                                        {
+                                            "id":  4284013,
+                                            "name":  "Nine Circles",
+                                            "creator":  "Zobros",
+                                            "difficulty":  "hard",
+                                            "tier":  11.15,
+                                            "coins":  3
+                                        }
+                                    ],
+                         "finale":  true,
+                         "trains":  [
+                                        "Wave",
+                                        "Nerve Control",
+                                        "Chokepoints"
+                                    ]
+                     }
+                 ],
+    "quests":  [
+                   {
+                       "id":  "first-demon",
+                       "name":  "Abandon All Hope",
+                       "description":  "Beat your first demon in this campaign",
+                       "type":  "beat_count",
+                       "count":  1,
+                       "xp":  100
+                   },
+                   {
+                       "id":  "first-chapter",
+                       "name":  "Lost Souls",
+                       "description":  "Clear Limbo",
+                       "type":  "clear_chapter",
+                       "chapter":  1,
+                       "xp":  150
+                   },
+                   {
+                       "id":  "demons-10",
+                       "name":  "Deeper Down",
+                       "description":  "Beat 10 demons in this campaign",
+                       "type":  "beat_count",
+                       "count":  10,
+                       "xp":  300
+                   },
+                   {
+                       "id":  "circles",
+                       "name":  "Circle Collector",
+                       "description":  "Beat ZXCircleS, SemiCircles, Neuf Cercles and Stella Circulos",
+                       "type":  "beat_levels",
+                       "ids":  [
+                                   72810041,
+                                   78964835,
+                                   110959028,
+                                   94604704
+                               ],
+                       "xp":  500
+                   },
+                   {
+                       "id":  "halfway",
+                       "name":  "Halfway to Hell",
+                       "description":  "Clear Wrath",
+                       "type":  "clear_chapter",
+                       "chapter":  5,
+                       "xp":  400
+                   },
+                   {
+                       "id":  "mediums-5",
+                       "name":  "Turning Up the Heat",
+                       "description":  "Beat 5 medium demons",
+                       "type":  "beat_difficulty",
+                       "difficulty":  "medium",
+                       "count":  5,
+                       "xp":  400
+                   },
+                   {
+                       "id":  "hells",
+                       "name":  "Hell Tour",
+                       "description":  "Beat Blue Hell, HELLFIRE and HeLL",
+                       "type":  "beat_levels",
+                       "ids":  [
+                                   11317271,
+                                   59814979,
+                                   25706351
+                               ],
+                       "xp":  500
+                   },
+                   {
+                       "id":  "before-goal",
+                       "name":  "No Way Back",
+                       "description":  "Beat all 24 demons before the goal",
+                       "type":  "beat_count",
+                       "count":  24,
+                       "xp":  1000
+                   },
+                   {
+                       "id":  "hell-coins",
+                       "name":  "Hell\u0027s Toll",
+                       "description":  "Collect 2 coins in HeLL",
+                       "type":  "collect_coins",
+                       "ids":  [
+                                   25706351
+                               ],
+                       "count":  2,
+                       "xp":  300
+                   },
+                   {
+                       "id":  "nine-circles-coin",
+                       "name":  "Treasure of the Pit",
+                       "description":  "Collect a coin in Nine Circles",
+                       "type":  "collect_coins",
+                       "ids":  [
+                                   4284013
+                               ],
+                       "count":  1,
+                       "xp":  600
+                   },
+                   {
+                       "id":  "goal",
+                       "name":  "Escape from Hell",
+                       "description":  "Beat Nine Circles",
+                       "type":  "clear_campaign",
+                       "xp":  2000
+                   }
+               ]
+}

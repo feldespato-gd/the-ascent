@@ -1,0 +1,90 @@
+{
+    "id": "sanctum",
+    "name": "Sanctum",
+    "subtitle": "Road to Acropolis",
+    "description": "Twenty-eight slow, timing-heavy demons up the steps of a dark temple, past Michigun's and Zobros' halls, to Acropolis at the top.",
+    "theme": {
+        "primary": [170, 170, 182],
+        "secondary": [14, 14, 18],
+        "background": 51,
+        "backgroundColor": [44, 44, 52],
+        "direction": "up",
+        "particles": "ash",
+        "style": "temple",
+        "layout": "steps",
+        "font": "gjFont19.fnt",
+        "accent": [235, 235, 242],
+        "panel": [62, 62, 72]
+    },
+    "medals": {
+        "complete": { "name": "Keeper of the Temple", "description": "Complete Sanctum, up to Acropolis" },
+        "perfect": { "name": "Carved in Stone", "description": "Earn every campaign star in Sanctum" }
+    },
+    "mastery": ["Pilgrim", "Acolyte", "Guardian", "Priest", "Archpriest", "Hierophant", "Oracle"],
+    "chapters": [
+        {
+            "name": "The Ruins",
+            "subtitle": "Stone I",
+            "description": "Broken stones at the foot of the hill. The climb starts here.",
+            "levels": [74261049, 65213344, 135989737, 78835843]
+        },
+        {
+            "name": "Fallen Pillars",
+            "subtitle": "Stone II",
+            "description": "Columns lying where they fell. Slow, careful easy demons.",
+            "levels": [128838975, 137454136, 145021004, 109558636]
+        },
+        {
+            "name": "The Steps",
+            "subtitle": "Stone III",
+            "description": "The long stair up the hill, and the first medium demons.",
+            "levels": [94108622, 89652282, 117739707, 135850220]
+        },
+        {
+            "name": "Colonnade",
+            "subtitle": "Stone IV",
+            "description": "Rows of dark columns. The timings get tighter.",
+            "levels": [113697434, 92405538, 86034910, 91056895]
+        },
+        {
+            "name": "Hall of Ash",
+            "subtitle": "Stone V",
+            "description": "A cold, quiet hall. The hardest mediums, slow and precise.",
+            "levels": [113659663, 62195944, 91674875, 4727649]
+        },
+        {
+            "name": "The Crypt",
+            "subtitle": "Stone VI",
+            "description": "Under the temple, in the dark: the first hard demons.",
+            "levels": [68408784, 115885877, 6300721, 119946157]
+        },
+        {
+            "name": "Inner Sanctum",
+            "subtitle": "Stone VII",
+            "description": "The last rooms before the top, and the first insanes. Acropolis is close.",
+            "levels": [11402965, 90829818, 10229235, 91578599]
+        },
+        {
+            "name": "Acropolis",
+            "subtitle": "The Temple",
+            "description": "Zobros' temple on the hill.",
+            "finale": true,
+            "levels": [5155022]
+        }
+    ],
+    "quests": [
+        { "id": "first-demon", "name": "First Stone", "description": "Beat your first demon in this campaign", "type": "beat_count", "count": 1, "xp": 100 },
+        { "id": "first-chapter", "name": "Through the Ruins", "description": "Clear The Ruins", "type": "clear_chapter", "chapter": 1, "xp": 150 },
+        { "id": "demons-10", "name": "Ten Trials", "description": "Beat 10 demons in this campaign", "type": "beat_count", "count": 10, "xp": 300 },
+        { "id": "mediums-5", "name": "Weathered", "description": "Beat 5 medium demons", "type": "beat_difficulty", "difficulty": "medium", "count": 5, "xp": 400 },
+        { "id": "halfway", "name": "Among the Columns", "description": "Clear Colonnade", "type": "clear_chapter", "chapter": 4, "xp": 500 },
+        { "id": "temples", "name": "Temple Trail", "description": "Beat Lava Temple, Temple of Time and Forest Temple", "type": "beat_levels", "ids": [4727649, 68408784, 11402965], "xp": 600 },
+        { "id": "hards-5", "name": "Stonemason", "description": "Beat 5 hard demons", "type": "beat_difficulty", "difficulty": "hard", "count": 5, "xp": 700 },
+        { "id": "zobros", "name": "Zobros' Halls", "description": "Beat Zobros' Forsaken Neon and Ultimate Demon Mix", "type": "beat_levels", "ids": [6300721, 10229235], "xp": 700 },
+        { "id": "insanes-3", "name": "Holy Terror", "description": "Beat 3 insane demons", "type": "beat_difficulty", "difficulty": "insane", "count": 3, "xp": 900 },
+        { "id": "before-goal", "name": "At the Gates", "description": "Beat all 28 demons before the goal", "type": "beat_count", "count": 28, "xp": 1200 },
+        { "id": "forsaken-neon-coins", "name": "Buried Treasure", "description": "Collect 2 coins in Forsaken Neon", "type": "collect_coins", "ids": [6300721], "count": 2, "xp": 300 },
+        { "id": "acropolis-coin", "name": "Temple Offering", "description": "Collect a coin in Acropolis", "type": "collect_coins", "ids": [5155022], "count": 1, "xp": 800 },
+        { "id": "goal", "name": "The High City", "description": "Beat Acropolis", "type": "clear_campaign", "xp": 2500 }
+    ]
+}

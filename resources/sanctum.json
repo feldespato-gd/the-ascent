@@ -1,0 +1,491 @@
+{
+    "id":  "sanctum",
+    "name":  "Sanctum",
+    "subtitle":  "Road to Acropolis",
+    "description":  "Twenty-eight slow, timing-heavy demons up the steps of a dark temple, past Michigun\u0027s and Zobros\u0027 halls, to Acropolis at the top.",
+    "theme":  {
+                  "primary":  [
+                                  170,
+                                  170,
+                                  182
+                              ],
+                  "secondary":  [
+                                    14,
+                                    14,
+                                    18
+                                ],
+                  "background":  51,
+                  "backgroundColor":  [
+                                          44,
+                                          44,
+                                          52
+                                      ],
+                  "direction":  "up",
+                  "particles":  "ash",
+                  "style":  "temple",
+                  "layout":  "steps",
+                  "font":  "gjFont19.fnt",
+                  "accent":  [
+                                 235,
+                                 235,
+                                 242
+                             ],
+                  "panel":  [
+                                62,
+                                62,
+                                72
+                            ]
+              },
+    "medals":  {
+                   "complete":  {
+                                    "name":  "Keeper of the Temple",
+                                    "description":  "Complete Sanctum, up to Acropolis"
+                                },
+                   "perfect":  {
+                                   "name":  "Carved in Stone",
+                                   "description":  "Earn every campaign star in Sanctum"
+                               }
+               },
+    "mastery":  [
+                    "Pilgrim",
+                    "Acolyte",
+                    "Guardian",
+                    "Priest",
+                    "Archpriest",
+                    "Hierophant",
+                    "Oracle"
+                ],
+    "chapters":  [
+                     {
+                         "name":  "The Ruins",
+                         "subtitle":  "Stone I",
+                         "description":  "Broken stones at the foot of the hill. The climb starts here.",
+                         "levels":  [
+                                        {
+                                            "id":  74261049,
+                                            "name":  "Olympic Faith",
+                                            "creator":  "Zhak",
+                                            "difficulty":  "easy",
+                                            "tier":  1.11,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  65213344,
+                                            "name":  "Sun Journey",
+                                            "creator":  "Shulkern",
+                                            "difficulty":  "easy",
+                                            "tier":  1.17,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  135989737,
+                                            "name":  "thunderscape",
+                                            "creator":  "R3XX3R",
+                                            "difficulty":  "easy",
+                                            "tier":  1.92,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  78835843,
+                                            "name":  "LOST",
+                                            "creator":  "Ausk",
+                                            "difficulty":  "easy",
+                                            "tier":  1.97,
+                                            "coins":  2
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Timings",
+                                        "Slow-Paced",
+                                        "Cube"
+                                    ]
+                     },
+                     {
+                         "name":  "Fallen Pillars",
+                         "subtitle":  "Stone II",
+                         "description":  "Columns lying where they fell. Slow, careful easy demons.",
+                         "levels":  [
+                                        {
+                                            "id":  128838975,
+                                            "name":  "BLOCKVEMBER",
+                                            "creator":  "smango23",
+                                            "difficulty":  "easy",
+                                            "tier":  1.95
+                                        },
+                                        {
+                                            "id":  137454136,
+                                            "name":  "Perimeter",
+                                            "creator":  "Blamery",
+                                            "difficulty":  "easy",
+                                            "tier":  2,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  145021004,
+                                            "name":  "flora2future",
+                                            "creator":  "metalevi",
+                                            "difficulty":  "easy",
+                                            "tier":  2.15,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  109558636,
+                                            "name":  "Royal Roost Ruins",
+                                            "creator":  "Glubfuberz",
+                                            "difficulty":  "easy",
+                                            "tier":  2.69
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Timings",
+                                        "Ship",
+                                        "Slow-Paced"
+                                    ]
+                     },
+                     {
+                         "name":  "The Steps",
+                         "subtitle":  "Stone III",
+                         "description":  "The long stair up the hill, and the first medium demons.",
+                         "levels":  [
+                                        {
+                                            "id":  94108622,
+                                            "name":  "amberette",
+                                            "creator":  "spark",
+                                            "difficulty":  "easy",
+                                            "tier":  3.05
+                                        },
+                                        {
+                                            "id":  89652282,
+                                            "name":  "CHALK",
+                                            "creator":  "BrainETR",
+                                            "difficulty":  "easy",
+                                            "tier":  3.11
+                                        },
+                                        {
+                                            "id":  117739707,
+                                            "name":  "Ode to Sunset",
+                                            "creator":  "rustere",
+                                            "difficulty":  "medium",
+                                            "tier":  3.77
+                                        },
+                                        {
+                                            "id":  135850220,
+                                            "name":  "Fighting the Shade",
+                                            "creator":  "SirBen10",
+                                            "difficulty":  "medium",
+                                            "tier":  4.08,
+                                            "coins":  3
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Timings",
+                                        "Cube",
+                                        "Chokepoints"
+                                    ]
+                     },
+                     {
+                         "name":  "Colonnade",
+                         "subtitle":  "Stone IV",
+                         "description":  "Rows of dark columns. The timings get tighter.",
+                         "levels":  [
+                                        {
+                                            "id":  113697434,
+                                            "name":  "MustFeedMustConsume",
+                                            "creator":  "Vizitek",
+                                            "difficulty":  "medium",
+                                            "tier":  5.21
+                                        },
+                                        {
+                                            "id":  92405538,
+                                            "name":  "Stable Skyline",
+                                            "creator":  "Split72",
+                                            "difficulty":  "medium",
+                                            "tier":  5.67
+                                        },
+                                        {
+                                            "id":  86034910,
+                                            "name":  "zpomalit dolu",
+                                            "creator":  "Jokys",
+                                            "difficulty":  "medium",
+                                            "tier":  5.79,
+                                            "coins":  2
+                                        },
+                                        {
+                                            "id":  91056895,
+                                            "name":  "Excursions",
+                                            "creator":  "Yendis",
+                                            "difficulty":  "medium",
+                                            "tier":  6.2
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Timings",
+                                        "Chokepoints",
+                                        "Nerve Control"
+                                    ]
+                     },
+                     {
+                         "name":  "Hall of Ash",
+                         "subtitle":  "Stone V",
+                         "description":  "A cold, quiet hall. The hardest mediums, slow and precise.",
+                         "levels":  [
+                                        {
+                                            "id":  113659663,
+                                            "name":  "thanks for play",
+                                            "creator":  "unlurshy",
+                                            "difficulty":  "medium",
+                                            "tier":  7
+                                        },
+                                        {
+                                            "id":  62195944,
+                                            "name":  "One Space",
+                                            "creator":  "Zoroa",
+                                            "difficulty":  "medium",
+                                            "tier":  7.03
+                                        },
+                                        {
+                                            "id":  91674875,
+                                            "name":  "Sunfall",
+                                            "creator":  "Zhorox",
+                                            "difficulty":  "medium",
+                                            "tier":  8.98
+                                        },
+                                        {
+                                            "id":  4727649,
+                                            "name":  "Lava Temple",
+                                            "creator":  "Michigun",
+                                            "difficulty":  "medium",
+                                            "tier":  9.02
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Timings",
+                                        "Chokepoints",
+                                        "Slow-Paced"
+                                    ]
+                     },
+                     {
+                         "name":  "The Crypt",
+                         "subtitle":  "Stone VI",
+                         "description":  "Under the temple, in the dark: the first hard demons.",
+                         "levels":  [
+                                        {
+                                            "id":  68408784,
+                                            "name":  "Temple of Time",
+                                            "creator":  "DavJT",
+                                            "difficulty":  "hard",
+                                            "tier":  11.16
+                                        },
+                                        {
+                                            "id":  115885877,
+                                            "name":  "Number 15",
+                                            "creator":  "MrPoopyBurger",
+                                            "difficulty":  "hard",
+                                            "tier":  11.18
+                                        },
+                                        {
+                                            "id":  6300721,
+                                            "name":  "Forsaken Neon",
+                                            "creator":  "Zobros",
+                                            "difficulty":  "hard",
+                                            "tier":  12.02,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  119946157,
+                                            "name":  "The Vault of Heaven",
+                                            "creator":  "charifma",
+                                            "difficulty":  "hard",
+                                            "tier":  12.03
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Timings",
+                                        "Nerve Control",
+                                        "Cube"
+                                    ]
+                     },
+                     {
+                         "name":  "Inner Sanctum",
+                         "subtitle":  "Stone VII",
+                         "description":  "The last rooms before the top, and the first insanes. Acropolis is close.",
+                         "levels":  [
+                                        {
+                                            "id":  11402965,
+                                            "name":  "Forest Temple",
+                                            "creator":  "Michigun",
+                                            "difficulty":  "hard",
+                                            "tier":  13.95
+                                        },
+                                        {
+                                            "id":  90829818,
+                                            "name":  "outpost",
+                                            "creator":  "Xepheron",
+                                            "difficulty":  "insane",
+                                            "tier":  15.42
+                                        },
+                                        {
+                                            "id":  10229235,
+                                            "name":  "Ultimate Demon Mix",
+                                            "creator":  "Zobros",
+                                            "difficulty":  "insane",
+                                            "tier":  15.78
+                                        },
+                                        {
+                                            "id":  91578599,
+                                            "name":  "zuttomae",
+                                            "creator":  "Wyntaee",
+                                            "difficulty":  "insane",
+                                            "tier":  16.03
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Timings",
+                                        "Ship",
+                                        "Nerve Control"
+                                    ]
+                     },
+                     {
+                         "name":  "Acropolis",
+                         "subtitle":  "The Temple",
+                         "description":  "Zobros\u0027 temple on the hill.",
+                         "levels":  [
+                                        {
+                                            "id":  5155022,
+                                            "name":  "Acropolis",
+                                            "creator":  "Zobros",
+                                            "difficulty":  "insane",
+                                            "tier":  17.2,
+                                            "coins":  3
+                                        }
+                                    ],
+                         "finale":  true,
+                         "trains":  [
+                                        "Timings",
+                                        "Slow-Paced",
+                                        "Cube"
+                                    ]
+                     }
+                 ],
+    "quests":  [
+                   {
+                       "id":  "first-demon",
+                       "name":  "First Stone",
+                       "description":  "Beat your first demon in this campaign",
+                       "type":  "beat_count",
+                       "count":  1,
+                       "xp":  100
+                   },
+                   {
+                       "id":  "first-chapter",
+                       "name":  "Through the Ruins",
+                       "description":  "Clear The Ruins",
+                       "type":  "clear_chapter",
+                       "chapter":  1,
+                       "xp":  150
+                   },
+                   {
+                       "id":  "demons-10",
+                       "name":  "Ten Trials",
+                       "description":  "Beat 10 demons in this campaign",
+                       "type":  "beat_count",
+                       "count":  10,
+                       "xp":  300
+                   },
+                   {
+                       "id":  "mediums-5",
+                       "name":  "Weathered",
+                       "description":  "Beat 5 medium demons",
+                       "type":  "beat_difficulty",
+                       "difficulty":  "medium",
+                       "count":  5,
+                       "xp":  400
+                   },
+                   {
+                       "id":  "halfway",
+                       "name":  "Among the Columns",
+                       "description":  "Clear Colonnade",
+                       "type":  "clear_chapter",
+                       "chapter":  4,
+                       "xp":  500
+                   },
+                   {
+                       "id":  "temples",
+                       "name":  "Temple Trail",
+                       "description":  "Beat Lava Temple, Temple of Time and Forest Temple",
+                       "type":  "beat_levels",
+                       "ids":  [
+                                   4727649,
+                                   68408784,
+                                   11402965
+                               ],
+                       "xp":  600
+                   },
+                   {
+                       "id":  "hards-5",
+                       "name":  "Stonemason",
+                       "description":  "Beat 5 hard demons",
+                       "type":  "beat_difficulty",
+                       "difficulty":  "hard",
+                       "count":  5,
+                       "xp":  700
+                   },
+                   {
+                       "id":  "zobros",
+                       "name":  "Zobros\u0027 Halls",
+                       "description":  "Beat Zobros\u0027 Forsaken Neon and Ultimate Demon Mix",
+                       "type":  "beat_levels",
+                       "ids":  [
+                                   6300721,
+                                   10229235
+                               ],
+                       "xp":  700
+                   },
+                   {
+                       "id":  "insanes-3",
+                       "name":  "Holy Terror",
+                       "description":  "Beat 3 insane demons",
+                       "type":  "beat_difficulty",
+                       "difficulty":  "insane",
+                       "count":  3,
+                       "xp":  900
+                   },
+                   {
+                       "id":  "before-goal",
+                       "name":  "At the Gates",
+                       "description":  "Beat all 28 demons before the goal",
+                       "type":  "beat_count",
+                       "count":  28,
+                       "xp":  1200
+                   },
+                   {
+                       "id":  "forsaken-neon-coins",
+                       "name":  "Buried Treasure",
+                       "description":  "Collect 2 coins in Forsaken Neon",
+                       "type":  "collect_coins",
+                       "ids":  [
+                                   6300721
+                               ],
+                       "count":  2,
+                       "xp":  300
+                   },
+                   {
+                       "id":  "acropolis-coin",
+                       "name":  "Temple Offering",
+                       "description":  "Collect a coin in Acropolis",
+                       "type":  "collect_coins",
+                       "ids":  [
+                                   5155022
+                               ],
+                       "count":  1,
+                       "xp":  800
+                   },
+                   {
+                       "id":  "goal",
+                       "name":  "The High City",
+                       "description":  "Beat Acropolis",
+                       "type":  "clear_campaign",
+                       "xp":  2500
+                   }
+               ]
+}

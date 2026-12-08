@@ -1,0 +1,97 @@
+{
+    "id": "altitude",
+    "name": "Altitude",
+    "subtitle": "Road to Acu",
+    "description": "Forty-eight fast, flowing, timing-heavy demons up a mountain in a storm, to neigefeu's Acu at the summit.",
+    "theme": {
+        "primary": [255, 140, 90],
+        "secondary": [60, 40, 90],
+        "background": 13,
+        "backgroundColor": [34, 28, 64],
+        "direction": "up",
+        "particles": "snow",
+        "style": "summit",
+        "layout": "switchback",
+        "font": "gjFont41.fnt",
+        "accent": [255, 215, 130],
+        "panel": [70, 60, 130]
+    },
+    "medals": {
+        "complete": { "name": "Above the Storm", "description": "Complete Altitude, up to Acu" },
+        "perfect": { "name": "Peak Perfection", "description": "Earn every campaign star in Altitude" }
+    },
+    "mastery": ["Hiker", "Trekker", "Pathfinder", "Alpinist", "Stormrider", "Summiteer", "Skyborn"],
+    "chapters": [
+        {
+            "name": "Base Camp",
+            "subtitle": "Camp I",
+            "description": "First steps on the trail: quick, flowing easy demons with Acu's pace.",
+            "levels": [147433271, 136796102, 125383562, 128446426, 130440595, 83158255]
+        },
+        {
+            "name": "Foothills",
+            "subtitle": "Camp II",
+            "description": "Timings start to matter. One level here is by neigefeu, Acu's creator.",
+            "levels": [136803479, 79691289, 129336909, 87194709, 97064861, 65244783]
+        },
+        {
+            "name": "Treeline",
+            "subtitle": "Camp III",
+            "description": "The air gets thinner: the hardest easy demons, then the first mediums.",
+            "levels": [97190089, 91817583, 56726218, 126401489, 64347494, 129420973]
+        },
+        {
+            "name": "Rockface",
+            "subtitle": "Camp IV",
+            "description": "Mostly mediums now. Tight clicks, quick waves.",
+            "levels": [83108698, 109124708, 89253706, 80560662, 61881279, 96457938]
+        },
+        {
+            "name": "Switchbacks",
+            "subtitle": "Camp V",
+            "description": "The path winds up through the hardest mediums. Keep your flow.",
+            "levels": [116111281, 93378889, 82965477, 82106233, 140359877, 105214287]
+        },
+        {
+            "name": "The Ridge",
+            "subtitle": "Camp VI",
+            "description": "Along the edge, into the first hard demons.",
+            "levels": [86005813, 71104913, 106816210, 40313947, 76022083, 72058638]
+        },
+        {
+            "name": "Icefall",
+            "subtitle": "Camp VII",
+            "description": "Late hard demons with Acu's chokepoints and fast waves.",
+            "levels": [78241497, 92037672, 94166144, 73056190, 114854864, 59413155]
+        },
+        {
+            "name": "Death Zone",
+            "subtitle": "Camp VIII",
+            "description": "Insane demons right below Acu. Survive them and the summit is in reach.",
+            "levels": [78810548, 137266721, 67069282, 90763727, 68688822, 113042054]
+        },
+        {
+            "name": "The Summit",
+            "subtitle": "The Goal",
+            "description": "Acu, by neigefeu. The only extreme on this road.",
+            "finale": true,
+            "levels": [61079355]
+        }
+    ],
+    "quests": [
+        { "id": "first-demon", "name": "Trailhead", "description": "Beat your first demon on the road", "type": "beat_count", "count": 1, "xp": 100 },
+        { "id": "first-chapter", "name": "Settled In", "description": "Clear Base Camp", "type": "clear_chapter", "chapter": 1, "xp": 150 },
+        { "id": "demons-10", "name": "Warming Up", "description": "Beat 10 demons in this campaign", "type": "beat_count", "count": 10, "xp": 300 },
+        { "id": "neigefeu", "name": "Fresh Tracks", "description": "Beat past, by Acu's creator neigefeu", "type": "beat_levels", "ids": [65244783], "xp": 400 },
+        { "id": "halfway", "name": "Halfway Up", "description": "Clear Rockface", "type": "clear_chapter", "chapter": 4, "xp": 600 },
+        { "id": "demons-25", "name": "Thin Air", "description": "Beat 25 demons in this campaign", "type": "beat_count", "count": 25, "xp": 700 },
+        { "id": "mediums-10", "name": "Steady Pace", "description": "Beat 10 medium demons", "type": "beat_difficulty", "difficulty": "medium", "count": 10, "xp": 500 },
+        { "id": "hards-6", "name": "Hard as Ice", "description": "Beat 6 hard demons", "type": "beat_difficulty", "difficulty": "hard", "count": 6, "xp": 900 },
+        { "id": "tier-14", "name": "Into the Clouds", "description": "Beat a demon of GDDL tier 14 or higher", "type": "beat_tier", "tier": 14, "count": 1, "xp": 900 },
+        { "id": "insanes-3", "name": "Hypoxia", "description": "Beat 3 insane demons", "type": "beat_difficulty", "difficulty": "insane", "count": 3, "xp": 1500 },
+        { "id": "before-goal", "name": "Last Camp", "description": "Beat all 48 demons before the goal", "type": "beat_count", "count": 48, "xp": 2000 },
+        { "id": "full-force-coins", "name": "Loose Change", "description": "Collect 2 coins in FULL FORCE", "type": "collect_coins", "ids": [105214287], "count": 2, "xp": 300 },
+        { "id": "bloom-coin", "name": "Edelweiss", "description": "Collect a coin in Bloom", "type": "collect_coins", "ids": [94166144], "count": 1, "xp": 600 },
+        { "id": "goal", "name": "Top of the World", "description": "Beat Acu", "type": "clear_campaign", "xp": 3000 }
+    ]
+}

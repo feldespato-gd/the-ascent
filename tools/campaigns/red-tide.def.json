@@ -1,0 +1,99 @@
+{
+    "id": "red-tide",
+    "name": "Red Tide",
+    "subtitle": "Road to Bloodbath",
+    "description": "Forty-eight ship-heavy, nerve-testing demons through a rising red tide, to Riot's Bloodbath.",
+    "theme": {
+        "primary": [220, 20, 35],
+        "secondary": [20, 0, 4],
+        "background": 9,
+        "backgroundColor": [70, 0, 8],
+        "direction": "up",
+        "particles": "blood",
+        "style": "blood",
+        "layout": "flow",
+        "font": "gjFont03.fnt",
+        "accent": [255, 120, 105],
+        "panel": [110, 10, 20]
+    },
+    "medals": {
+        "complete": { "name": "Drowned in Red", "description": "Complete Red Tide, through to Bloodbath" },
+        "perfect": { "name": "Blood Moon", "description": "Earn every campaign star in Red Tide" }
+    },
+    "mastery": ["Scratched", "Wounded", "Bloodied", "Bloodhound", "Ravager", "Bloodborn", "Bloodlord"],
+    "chapters": [
+        {
+            "name": "First Cut",
+            "subtitle": "Vein I",
+            "description": "Just a scratch. Easy demons with Bloodbath's ship and chokepoints.",
+            "levels": [128665322, 109794208, 131091804, 145980259, 61522604, 152848796]
+        },
+        {
+            "name": "Bloodshot",
+            "subtitle": "Vein II",
+            "description": "Eyes going red: harder easy demons, and a take on Bloodbath itself.",
+            "levels": [94759343, 56283849, 103142470, 78161069, 96257670, 138863895]
+        },
+        {
+            "name": "Red Mist",
+            "subtitle": "Vein III",
+            "description": "A red haze settles in: the first medium demons.",
+            "levels": [89278986, 91146993, 77428474, 93903458, 79303282, 81580511]
+        },
+        {
+            "name": "Open Wound",
+            "subtitle": "Vein IV",
+            "description": "It starts to bleed. Longer mediums that test your nerve.",
+            "levels": [85617039, 40221649, 13492264, 13155403, 90005191, 21761387]
+        },
+        {
+            "name": "Hemorrhage",
+            "subtitle": "Vein V",
+            "description": "No stopping it now: the first hard demons.",
+            "levels": [78892868, 107412649, 105448036, 127252162, 79349850, 84815242]
+        },
+        {
+            "name": "Crimson Tide",
+            "subtitle": "Vein VI",
+            "description": "Red up to your knees. Hard demons, then the first insane.",
+            "levels": [115205156, 91680867, 82210980, 94944574, 36667269, 58570720]
+        },
+        {
+            "name": "Bloodlust",
+            "subtitle": "Vein VII",
+            "description": "A taste for more: insanes, with Bloodbath's tight ship in sight.",
+            "levels": [59484994, 84324862, 91533016, 91424942, 68662732, 71756118]
+        },
+        {
+            "name": "Red World",
+            "subtitle": "Vein VIII",
+            "description": "Everything is red: the first extremes, then Riot's Red World Rebirth.",
+            "levels": [91090124, 63454332, 90661998, 95471187, 113138918, 20077821]
+        },
+        {
+            "name": "Bloodbath",
+            "subtitle": "The Goal",
+            "description": "Bloodbath, by Riot. The legend.",
+            "finale": true,
+            "levels": [10565740]
+        }
+    ],
+    "quests": [
+        { "id": "first-demon", "name": "First Drop", "description": "Beat your first demon in this campaign", "type": "beat_count", "count": 1, "xp": 100 },
+        { "id": "first-chapter", "name": "First Blood", "description": "Clear First Cut", "type": "clear_chapter", "chapter": 1, "xp": 150 },
+        { "id": "demons-10", "name": "Drawing Blood", "description": "Beat 10 demons in this campaign", "type": "beat_count", "count": 10, "xp": 300 },
+        { "id": "mediums-10", "name": "Seeing Red", "description": "Beat 10 medium demons", "type": "beat_difficulty", "difficulty": "medium", "count": 10, "xp": 500 },
+        { "id": "blood-relatives", "name": "Blood Relatives", "description": "Beat Bloudebafe, Bloudeleuste and Bloodbath Z", "type": "beat_levels", "ids": [56283849, 77428474, 21761387], "xp": 600 },
+        { "id": "halfway", "name": "Half Drained", "description": "Clear Open Wound", "type": "clear_chapter", "chapter": 4, "xp": 600 },
+        { "id": "demons-25", "name": "Bleeding Out", "description": "Beat 25 demons in this campaign", "type": "beat_count", "count": 25, "xp": 700 },
+        { "id": "hards-8", "name": "Thick Blood", "description": "Beat 8 hard demons", "type": "beat_difficulty", "difficulty": "hard", "count": 8, "xp": 900 },
+        { "id": "shades-of-red", "name": "Shades of Red", "description": "Beat red alert, Rosegold, Scarlet Devil, Redscale and Scarlet Pulse", "type": "beat_levels", "ids": [128665322, 96257670, 13492264, 79349850, 59484994], "xp": 1000 },
+        { "id": "insanes-5", "name": "Blood Frenzy", "description": "Beat 5 insane demons", "type": "beat_difficulty", "difficulty": "insane", "count": 5, "xp": 1500 },
+        { "id": "carnage", "name": "Carnage", "description": "Beat INCINERATE, DAMAGE and DISCO MASSACRE", "type": "beat_levels", "ids": [107412649, 84324862, 91090124], "xp": 1500 },
+        { "id": "extremes-2", "name": "Bloodletting", "description": "Beat 2 extreme demons", "type": "beat_difficulty", "difficulty": "extreme", "count": 2, "xp": 1800 },
+        { "id": "before-goal", "name": "Last Drop", "description": "Beat all 48 demons before the goal", "type": "beat_count", "count": 48, "xp": 2000 },
+        { "id": "scarlet-devil-coins", "name": "Blood Money", "description": "Collect 2 coins in Scarlet Devil", "type": "collect_coins", "ids": [13492264], "count": 2, "xp": 350 },
+        { "id": "achlys-coin", "name": "Blood Sample", "description": "Collect a coin in Achlys", "type": "collect_coins", "ids": [68662732], "count": 1, "xp": 800 },
+        { "id": "goal", "name": "Bathed in Blood", "description": "Beat Bloodbath", "type": "clear_campaign", "xp": 3000 }
+    ]
+}

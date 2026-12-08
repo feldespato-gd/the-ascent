@@ -1,0 +1,657 @@
+{
+    "id":  "altitude",
+    "name":  "Altitude",
+    "subtitle":  "Road to Acu",
+    "description":  "Forty-eight fast, flowing, timing-heavy demons up a mountain in a storm, to neigefeu\u0027s Acu at the summit.",
+    "theme":  {
+                  "primary":  [
+                                  255,
+                                  140,
+                                  90
+                              ],
+                  "secondary":  [
+                                    60,
+                                    40,
+                                    90
+                                ],
+                  "background":  13,
+                  "backgroundColor":  [
+                                          34,
+                                          28,
+                                          64
+                                      ],
+                  "direction":  "up",
+                  "particles":  "snow",
+                  "style":  "summit",
+                  "layout":  "switchback",
+                  "font":  "gjFont41.fnt",
+                  "accent":  [
+                                 255,
+                                 215,
+                                 130
+                             ],
+                  "panel":  [
+                                70,
+                                60,
+                                130
+                            ]
+              },
+    "medals":  {
+                   "complete":  {
+                                    "name":  "Above the Storm",
+                                    "description":  "Complete Altitude, up to Acu"
+                                },
+                   "perfect":  {
+                                   "name":  "Peak Perfection",
+                                   "description":  "Earn every campaign star in Altitude"
+                               }
+               },
+    "mastery":  [
+                    "Hiker",
+                    "Trekker",
+                    "Pathfinder",
+                    "Alpinist",
+                    "Stormrider",
+                    "Summiteer",
+                    "Skyborn"
+                ],
+    "chapters":  [
+                     {
+                         "name":  "Base Camp",
+                         "subtitle":  "Camp I",
+                         "description":  "First steps on the trail: quick, flowing easy demons with Acu\u0027s pace.",
+                         "levels":  [
+                                        {
+                                            "id":  147433271,
+                                            "name":  "SET IT OFF",
+                                            "creator":  "Jayzzen",
+                                            "difficulty":  "easy",
+                                            "tier":  1.69,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  136796102,
+                                            "name":  "RAGING RAPIDS",
+                                            "creator":  "FunkYFries",
+                                            "difficulty":  "easy",
+                                            "tier":  1.78
+                                        },
+                                        {
+                                            "id":  125383562,
+                                            "name":  "Annyeongz",
+                                            "creator":  "issanagay",
+                                            "difficulty":  "easy",
+                                            "tier":  1.78,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  128446426,
+                                            "name":  "Fully Charged",
+                                            "creator":  "PepeTheGod",
+                                            "difficulty":  "easy",
+                                            "tier":  1.9
+                                        },
+                                        {
+                                            "id":  130440595,
+                                            "name":  "Butterfly Dance",
+                                            "creator":  "Knocturnall",
+                                            "difficulty":  "easy",
+                                            "tier":  1.95,
+                                            "coins":  2
+                                        },
+                                        {
+                                            "id":  83158255,
+                                            "name":  "Absolute Garbage",
+                                            "creator":  "bli",
+                                            "difficulty":  "easy",
+                                            "tier":  2.01
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Fast-Paced",
+                                        "Flow",
+                                        "Timings"
+                                    ]
+                     },
+                     {
+                         "name":  "Foothills",
+                         "subtitle":  "Camp II",
+                         "description":  "Timings start to matter. One level here is by neigefeu, Acu\u0027s creator.",
+                         "levels":  [
+                                        {
+                                            "id":  136803479,
+                                            "name":  "HALFWORLD",
+                                            "creator":  "Entium",
+                                            "difficulty":  "easy",
+                                            "tier":  2.16,
+                                            "coins":  2
+                                        },
+                                        {
+                                            "id":  79691289,
+                                            "name":  "Born Survivor",
+                                            "creator":  "Splinter25",
+                                            "difficulty":  "easy",
+                                            "tier":  2.19,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  129336909,
+                                            "name":  "Not Psychedelia",
+                                            "creator":  "oleki",
+                                            "difficulty":  "easy",
+                                            "tier":  2.33,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  87194709,
+                                            "name":  "Infertechno",
+                                            "creator":  "xVainaja",
+                                            "difficulty":  "easy",
+                                            "tier":  2.66
+                                        },
+                                        {
+                                            "id":  97064861,
+                                            "name":  "Flicker",
+                                            "creator":  "CuaeR",
+                                            "difficulty":  "easy",
+                                            "tier":  2.77,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  65244783,
+                                            "name":  "past",
+                                            "creator":  "neigefeu",
+                                            "difficulty":  "easy",
+                                            "tier":  2.93
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Flow",
+                                        "Fast-Paced",
+                                        "Timings"
+                                    ]
+                     },
+                     {
+                         "name":  "Treeline",
+                         "subtitle":  "Camp III",
+                         "description":  "The air gets thinner: the hardest easy demons, then the first mediums.",
+                         "levels":  [
+                                        {
+                                            "id":  97190089,
+                                            "name":  "DynamiX",
+                                            "creator":  "Akvaz",
+                                            "difficulty":  "easy",
+                                            "tier":  3.2,
+                                            "coins":  2
+                                        },
+                                        {
+                                            "id":  91817583,
+                                            "name":  "Rain Dance",
+                                            "creator":  "jrocks5455",
+                                            "difficulty":  "easy",
+                                            "tier":  3.28
+                                        },
+                                        {
+                                            "id":  56726218,
+                                            "name":  "Dont Stop Me Now",
+                                            "creator":  "TwisterDude161",
+                                            "difficulty":  "easy",
+                                            "tier":  3.85,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  126401489,
+                                            "name":  "Shielded",
+                                            "creator":  "AuroraTrix",
+                                            "difficulty":  "medium",
+                                            "tier":  4.13,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  64347494,
+                                            "name":  "Akos",
+                                            "creator":  "CattoMeowz",
+                                            "difficulty":  "medium",
+                                            "tier":  4.26
+                                        },
+                                        {
+                                            "id":  129420973,
+                                            "name":  "Red CoronatioN",
+                                            "creator":  "stanstanmansan",
+                                            "difficulty":  "easy",
+                                            "tier":  4.29,
+                                            "coins":  2
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Fast-Paced",
+                                        "Flow",
+                                        "Timings"
+                                    ]
+                     },
+                     {
+                         "name":  "Rockface",
+                         "subtitle":  "Camp IV",
+                         "description":  "Mostly mediums now. Tight clicks, quick waves.",
+                         "levels":  [
+                                        {
+                                            "id":  83108698,
+                                            "name":  "CHEXTMIX",
+                                            "creator":  "KittKittay",
+                                            "difficulty":  "easy",
+                                            "tier":  4.77
+                                        },
+                                        {
+                                            "id":  109124708,
+                                            "name":  "Shattered Realms",
+                                            "creator":  "thebun",
+                                            "difficulty":  "medium",
+                                            "tier":  4.88
+                                        },
+                                        {
+                                            "id":  89253706,
+                                            "name":  "Violettas",
+                                            "creator":  "SStartDash",
+                                            "difficulty":  "medium",
+                                            "tier":  5.07
+                                        },
+                                        {
+                                            "id":  80560662,
+                                            "name":  "HEMI",
+                                            "creator":  "X1RON",
+                                            "difficulty":  "medium",
+                                            "tier":  5.19
+                                        },
+                                        {
+                                            "id":  61881279,
+                                            "name":  "Homecoming",
+                                            "creator":  "Seokso",
+                                            "difficulty":  "medium",
+                                            "tier":  5.26
+                                        },
+                                        {
+                                            "id":  96457938,
+                                            "name":  "inner",
+                                            "creator":  "flumet",
+                                            "difficulty":  "medium",
+                                            "tier":  5.27
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Flow",
+                                        "Fast-Paced",
+                                        "Timings"
+                                    ]
+                     },
+                     {
+                         "name":  "Switchbacks",
+                         "subtitle":  "Camp V",
+                         "description":  "The path winds up through the hardest mediums. Keep your flow.",
+                         "levels":  [
+                                        {
+                                            "id":  116111281,
+                                            "name":  "No Way",
+                                            "creator":  "COB3",
+                                            "difficulty":  "medium",
+                                            "tier":  5.84,
+                                            "coins":  2
+                                        },
+                                        {
+                                            "id":  93378889,
+                                            "name":  "Happiness Injection",
+                                            "creator":  "LightPotatoDev",
+                                            "difficulty":  "medium",
+                                            "tier":  5.92,
+                                            "coins":  2
+                                        },
+                                        {
+                                            "id":  82965477,
+                                            "name":  "Workzone",
+                                            "creator":  "SophPaprika",
+                                            "difficulty":  "medium",
+                                            "tier":  6.06
+                                        },
+                                        {
+                                            "id":  82106233,
+                                            "name":  "modus",
+                                            "creator":  "ElectricNJ",
+                                            "difficulty":  "medium",
+                                            "tier":  7.04
+                                        },
+                                        {
+                                            "id":  140359877,
+                                            "name":  "Fire Barrier",
+                                            "creator":  "mathman796",
+                                            "difficulty":  "medium",
+                                            "tier":  7.21,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  105214287,
+                                            "name":  "FULL FORCE",
+                                            "creator":  "Dymond16",
+                                            "difficulty":  "medium",
+                                            "tier":  7.22,
+                                            "coins":  3
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Fast-Paced",
+                                        "Timings",
+                                        "Flow"
+                                    ]
+                     },
+                     {
+                         "name":  "The Ridge",
+                         "subtitle":  "Camp VI",
+                         "description":  "Along the edge, into the first hard demons.",
+                         "levels":  [
+                                        {
+                                            "id":  86005813,
+                                            "name":  "VILE CHASM",
+                                            "creator":  "ToastLord",
+                                            "difficulty":  "medium",
+                                            "tier":  8.86
+                                        },
+                                        {
+                                            "id":  71104913,
+                                            "name":  "Left Behind",
+                                            "creator":  "CarlosArt16",
+                                            "difficulty":  "medium",
+                                            "tier":  9.35
+                                        },
+                                        {
+                                            "id":  106816210,
+                                            "name":  "meteor strike",
+                                            "creator":  "Devilmine",
+                                            "difficulty":  "hard",
+                                            "tier":  10.19,
+                                            "coins":  2
+                                        },
+                                        {
+                                            "id":  40313947,
+                                            "name":  "Civic",
+                                            "creator":  "LuichoX",
+                                            "difficulty":  "hard",
+                                            "tier":  10.63,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  76022083,
+                                            "name":  "Phase 3",
+                                            "creator":  "danerdogger",
+                                            "difficulty":  "hard",
+                                            "tier":  10.81,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  72058638,
+                                            "name":  "Neverending",
+                                            "creator":  "fladalt",
+                                            "difficulty":  "hard",
+                                            "tier":  10.91
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Flow",
+                                        "Fast-Paced",
+                                        "Timings"
+                                    ]
+                     },
+                     {
+                         "name":  "Icefall",
+                         "subtitle":  "Camp VII",
+                         "description":  "Late hard demons with Acu\u0027s chokepoints and fast waves.",
+                         "levels":  [
+                                        {
+                                            "id":  78241497,
+                                            "name":  "Alteration",
+                                            "creator":  "GiaMmiX",
+                                            "difficulty":  "hard",
+                                            "tier":  12.23
+                                        },
+                                        {
+                                            "id":  92037672,
+                                            "name":  "Ngu",
+                                            "creator":  "Catim",
+                                            "difficulty":  "hard",
+                                            "tier":  13.07
+                                        },
+                                        {
+                                            "id":  94166144,
+                                            "name":  "Bloom",
+                                            "creator":  "fhewi",
+                                            "difficulty":  "hard",
+                                            "tier":  13.42,
+                                            "coins":  3
+                                        },
+                                        {
+                                            "id":  73056190,
+                                            "name":  "Celestial Dimension",
+                                            "creator":  "Anya21",
+                                            "difficulty":  "hard",
+                                            "tier":  13.97
+                                        },
+                                        {
+                                            "id":  114854864,
+                                            "name":  "LOCK IN",
+                                            "creator":  "sparktwo",
+                                            "difficulty":  "hard",
+                                            "tier":  14.06,
+                                            "coins":  1
+                                        },
+                                        {
+                                            "id":  59413155,
+                                            "name":  "HASH",
+                                            "creator":  "flash",
+                                            "difficulty":  "hard",
+                                            "tier":  14.75
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Fast-Paced",
+                                        "Timings",
+                                        "Flow"
+                                    ]
+                     },
+                     {
+                         "name":  "Death Zone",
+                         "subtitle":  "Camp VIII",
+                         "description":  "Insane demons right below Acu. Survive them and the summit is in reach.",
+                         "levels":  [
+                                        {
+                                            "id":  78810548,
+                                            "name":  "Wake Up Call",
+                                            "creator":  "Split72",
+                                            "difficulty":  "insane",
+                                            "tier":  15.87
+                                        },
+                                        {
+                                            "id":  137266721,
+                                            "name":  "UltraUltraUltraUltra",
+                                            "creator":  "Twandash",
+                                            "difficulty":  "insane",
+                                            "tier":  16.49
+                                        },
+                                        {
+                                            "id":  67069282,
+                                            "name":  "Swirling Fire",
+                                            "creator":  "Jenkins",
+                                            "difficulty":  "insane",
+                                            "tier":  17.22
+                                        },
+                                        {
+                                            "id":  90763727,
+                                            "name":  "rose",
+                                            "creator":  "Eggsncoffee",
+                                            "difficulty":  "insane",
+                                            "tier":  17.47
+                                        },
+                                        {
+                                            "id":  68688822,
+                                            "name":  "Ulon",
+                                            "creator":  "OliSW",
+                                            "difficulty":  "insane",
+                                            "tier":  18.82
+                                        },
+                                        {
+                                            "id":  113042054,
+                                            "name":  "Glitter",
+                                            "creator":  "Fizzlen",
+                                            "difficulty":  "insane",
+                                            "tier":  19.41
+                                        }
+                                    ],
+                         "trains":  [
+                                        "Fast-Paced",
+                                        "Timings",
+                                        "Flow"
+                                    ]
+                     },
+                     {
+                         "name":  "The Summit",
+                         "subtitle":  "The Goal",
+                         "description":  "Acu, by neigefeu. The only extreme on this road.",
+                         "levels":  [
+                                        {
+                                            "id":  61079355,
+                                            "name":  "Acu",
+                                            "creator":  "neigefeu",
+                                            "difficulty":  "extreme",
+                                            "tier":  20.25
+                                        }
+                                    ],
+                         "finale":  true,
+                         "trains":  [
+                                        "Timings",
+                                        "Fast-Paced",
+                                        "Flow"
+                                    ]
+                     }
+                 ],
+    "quests":  [
+                   {
+                       "id":  "first-demon",
+                       "name":  "Trailhead",
+                       "description":  "Beat your first demon on the road",
+                       "type":  "beat_count",
+                       "count":  1,
+                       "xp":  100
+                   },
+                   {
+                       "id":  "first-chapter",
+                       "name":  "Settled In",
+                       "description":  "Clear Base Camp",
+                       "type":  "clear_chapter",
+                       "chapter":  1,
+                       "xp":  150
+                   },
+                   {
+                       "id":  "demons-10",
+                       "name":  "Warming Up",
+                       "description":  "Beat 10 demons in this campaign",
+                       "type":  "beat_count",
+                       "count":  10,
+                       "xp":  300
+                   },
+                   {
+                       "id":  "neigefeu",
+                       "name":  "Fresh Tracks",
+                       "description":  "Beat past, by Acu\u0027s creator neigefeu",
+                       "type":  "beat_levels",
+                       "ids":  [
+                                   65244783
+                               ],
+                       "xp":  400
+                   },
+                   {
+                       "id":  "halfway",
+                       "name":  "Halfway Up",
+                       "description":  "Clear Rockface",
+                       "type":  "clear_chapter",
+                       "chapter":  4,
+                       "xp":  600
+                   },
+                   {
+                       "id":  "demons-25",
+                       "name":  "Thin Air",
+                       "description":  "Beat 25 demons in this campaign",
+                       "type":  "beat_count",
+                       "count":  25,
+                       "xp":  700
+                   },
+                   {
+                       "id":  "mediums-10",
+                       "name":  "Steady Pace",
+                       "description":  "Beat 10 medium demons",
+                       "type":  "beat_difficulty",
+                       "difficulty":  "medium",
+                       "count":  10,
+                       "xp":  500
+                   },
+                   {
+                       "id":  "hards-6",
+                       "name":  "Hard as Ice",
+                       "description":  "Beat 6 hard demons",
+                       "type":  "beat_difficulty",
+                       "difficulty":  "hard",
+                       "count":  6,
+                       "xp":  900
+                   },
+                   {
+                       "id":  "tier-14",
+                       "name":  "Into the Clouds",
+                       "description":  "Beat a demon of GDDL tier 14 or higher",
+                       "type":  "beat_tier",
+                       "tier":  14,
+                       "count":  1,
+                       "xp":  900
+                   },
+                   {
+                       "id":  "insanes-3",
+                       "name":  "Hypoxia",
+                       "description":  "Beat 3 insane demons",
+                       "type":  "beat_difficulty",
+                       "difficulty":  "insane",
+                       "count":  3,
+                       "xp":  1500
+                   },
+                   {
+                       "id":  "before-goal",
+                       "name":  "Last Camp",
+                       "description":  "Beat all 48 demons before the goal",
+                       "type":  "beat_count",
+                       "count":  48,
+                       "xp":  2000
+                   },
+                   {
+                       "id":  "full-force-coins",
+                       "name":  "Loose Change",
+                       "description":  "Collect 2 coins in FULL FORCE",
+                       "type":  "collect_coins",
+                       "ids":  [
+                                   105214287
+                               ],
+                       "count":  2,
+                       "xp":  300
+                   },
+                   {
+                       "id":  "bloom-coin",
+                       "name":  "Edelweiss",
+                       "description":  "Collect a coin in Bloom",
+                       "type":  "collect_coins",
+                       "ids":  [
+                                   94166144
+                               ],
+                       "count":  1,
+                       "xp":  600
+                   },
+                   {
+                       "id":  "goal",
+                       "name":  "Top of the World",
+                       "description":  "Beat Acu",
+                       "type":  "clear_campaign",
+                       "xp":  3000
+                   }
+               ]
+}
