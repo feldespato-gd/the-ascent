@@ -62,7 +62,7 @@ More roads are coming.
 
 ## How it was made
 
-The code was written with AI assistance (Claude), under my direction. I designed every system and screen, played every road and feature in game, refined the visuals over many rounds of feedback, and went through the codebase myself to understand how it works. Before release the whole codebase was reviewed for stability: the game hooks, memory and textures, save safety, compatibility with other mods and different screen sizes.
+The code was mostly written with AI assistance (Claude), under the developer's direction. Every system and screen was designed by the developer, every road and feature was played and tested in game, and the visuals were refined over many rounds of feedback. The codebase has been closely read and reviewed, and before release it went through a full stability review: the game hooks, memory and textures, save safety, compatibility with other mods and different screen sizes.
 
 - [docs/architecture.md](docs/architecture.md): how the code is organized and how data flows through it.
 - [docs/stability.md](docs/stability.md): how the mod stays safe in the game, what was tested, and what is known.

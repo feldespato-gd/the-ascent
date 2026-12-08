@@ -5,10 +5,9 @@ reviewers and for future changes. Written after a full review of the code (Decem
 with the fixes it led to.
 
 ## How it was made
-The code was written with AI assistance (Claude), under the developer's direction: every
-feature was designed, played and checked in game step by step, visual changes went through
-several rounds of feedback, and the developer went through the codebase to understand how it
-works. Before release the code was reviewed as a whole for crashes, leaks and hidden bugs
+The code was mostly written with AI assistance (Claude), under the developer's direction:
+every feature was designed, played and checked in game step by step, visual changes went
+through several rounds of feedback, and the codebase has been closely read and reviewed. Before release the code was reviewed as a whole for crashes, leaks and hidden bugs
 (this document). How the code is organized is in [architecture.md](architecture.md); the
 design notes and decisions are kept in `CLAUDE.md`.
 
