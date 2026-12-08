@@ -155,7 +155,7 @@ GD's window is always 320 points tall; its width follows the aspect ratio: 4:3 ~
 - Backgrounds and style decor use `getWinSize`, so they cover any width.
 
 ## Saves across updates (rules since the first release)
-**Not released yet** (as of Dec 2026): nobody has a save, so IDs, quests, levels and save keys may still change freely, and the version stays v1.0.0. From the release on, versioning starts and these rules are strict: before every change, check that it keeps players' progress (IDs, save keys, claims), and say so when it doesn't.
+**Released** (Dec 8 2026): v1.0.0 is on GitHub Releases and was submitted to the Geode Index the same day (awaiting review). Players can have saves now, so these rules are strict: before every change, check that it keeps players' progress (IDs, save keys, claims), and say so when it doesn't. Every behavior change ships as a new version (bump `mod.json` and `CMakeLists.txt`, changelog entry, new GitHub release; never replace a released file), submitted with `geode index mods update`.
 Players keep their progress through updates only if these hold:
 - Never rename a campaign `id`, a quest `id` or a medal ID: every save key and claim hangs on them (`claimed-<id>`, `stars-<id>`, `steps-<id>`, `coins-<id>`, `unlocked-<id>`, `seen-medals`). Display names can change freely.
 - Progress itself comes from GD (beaten levels, best %, coins), and XP, ranks and mastery are computed, never stored: nothing to migrate when formulas change. Avoid lowering XP values, though: ranks would drop.
